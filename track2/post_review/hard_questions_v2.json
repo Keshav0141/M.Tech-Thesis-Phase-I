@@ -1,0 +1,4348 @@
+[
+ {
+  "question_text": "What sort of creature is a whirligig?",
+  "ground_truth_answer": "A WATER BEETLE",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 7,
+   "is_year_answer": false,
+   "n_aliases": 4,
+   "source_id": "sfq_1359"
+  },
+  "question_id": "factual_0001",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which South Atlantic island suffered a volcanic eruption in 1963, forcing the inhabitants to be evacuated to Britain?",
+  "ground_truth_answer": "TRISTAN DA CUNHA",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 18,
+   "is_year_answer": false,
+   "n_aliases": 18,
+   "source_id": "sfq_7447"
+  },
+  "question_id": "factual_0002",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who was the first Plantagenet monarch?",
+  "ground_truth_answer": "HENRY II",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 6,
+   "is_year_answer": false,
+   "n_aliases": 13,
+   "source_id": "sfq_21360"
+  },
+  "question_id": "factual_0003",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "In which novel does the valet Passerpartout appear?",
+  "ground_truth_answer": "Around the World in 80 days",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 8,
+   "is_year_answer": false,
+   "n_aliases": 21,
+   "source_id": "dpql_5567"
+  },
+  "question_id": "factual_0004",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "NASA's Voyager I probe, leaving our solar system 12 billion miles from Earth in September 2013, contains a voice message from which US president, in office at its launch?",
+  "ground_truth_answer": "Jimmy Carter",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 29,
+   "is_year_answer": false,
+   "n_aliases": 57,
+   "source_id": "bb_4173"
+  },
+  "question_id": "factual_0005",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who was the only canonised King of France? (name and number)",
+  "ground_truth_answer": "Louis IX",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 11,
+   "is_year_answer": false,
+   "n_aliases": 22,
+   "source_id": "dpql_5342"
+  },
+  "question_id": "factual_0006",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "In which sea is the Gulf of Genoa?",
+  "ground_truth_answer": "LIGURIAN SEA",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 8,
+   "is_year_answer": false,
+   "n_aliases": 6,
+   "source_id": "odql_7896"
+  },
+  "question_id": "factual_0007",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "This summer saw the appearance of which famous sportsman in Virgin Media ads?",
+  "ground_truth_answer": "USAIN BOLT",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 13,
+   "is_year_answer": false,
+   "n_aliases": 12,
+   "source_id": "dpql_469"
+  },
+  "question_id": "factual_0008",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Jack and Kit Wright, Thomas and Robert Wintour, Ambrose Rookwood and Sir Everard Digby amongst others are all associated with which historical event?",
+  "ground_truth_answer": "Gunpowder Plot",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 23,
+   "is_year_answer": false,
+   "n_aliases": 10,
+   "source_id": "sfq_355"
+  },
+  "question_id": "factual_0009",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What was Kevin Kline's first movie?",
+  "ground_truth_answer": "Sophie's Choice",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 6,
+   "is_year_answer": false,
+   "n_aliases": 4,
+   "source_id": "tc_70"
+  },
+  "question_id": "factual_0010",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "spot_checked"
+ },
+ {
+  "question_text": "What religiously affiliated people are associated with Salt Lake City?",
+  "ground_truth_answer": "Mormons",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "qw_13280"
+  },
+  "question_id": "factual_0011",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who was Theodore Roosevelt's Vice President between 1905 and 1909?",
+  "ground_truth_answer": "Charles W. Fairbanks",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "tc_710"
+  },
+  "question_id": "factual_0012",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What is the more common name for the species Panthera Onca?",
+  "ground_truth_answer": "JAGUAR",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 11,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "sfq_19792"
+  },
+  "question_id": "factual_0013",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who won the 2009 Australian men's tennis Open Championship?",
+  "ground_truth_answer": "Rafael Nadal",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 9,
+   "is_year_answer": false,
+   "n_aliases": 15,
+   "source_id": "bb_8609"
+  },
+  "question_id": "factual_0014",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What is Madame Bovary’s first name in the 1856 novel by Gustave Flaubert?",
+  "ground_truth_answer": "Emma",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 13,
+   "is_year_answer": false,
+   "n_aliases": 8,
+   "source_id": "qb_6479"
+  },
+  "question_id": "factual_0015",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Not counting the City of London, which is the smallest city in England by population?",
+  "ground_truth_answer": "Wells",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 15,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "sfq_13111"
+  },
+  "question_id": "factual_0016",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who hid in the Boscobel Oak?",
+  "ground_truth_answer": "Charles II",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 6,
+   "is_year_answer": false,
+   "n_aliases": 9,
+   "source_id": "sfq_5807"
+  },
+  "question_id": "factual_0017",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What was the name of the Hunchback of Notre Dame?",
+  "ground_truth_answer": "Quasimodo",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "jp_3022"
+  },
+  "question_id": "factual_0018",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Prior to the introduction of the Euro, which coin was equal to one-hundredth of a French Franc?",
+  "ground_truth_answer": "CENTIME",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 17,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "odql_252"
+  },
+  "question_id": "factual_0019",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "\"Who represented the United Kingdom in the Eurovision Song Contest in 1975 with the song \"\"Let me be the one\"\"?\"",
+  "ground_truth_answer": "The Shadows",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 20,
+   "is_year_answer": false,
+   "n_aliases": 7,
+   "source_id": "sfq_7355"
+  },
+  "question_id": "factual_0020",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "George A Custer died in which battle?",
+  "ground_truth_answer": "Battle of Little Big Horn",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 7,
+   "is_year_answer": false,
+   "n_aliases": 26,
+   "source_id": "qf_1573"
+  },
+  "question_id": "factual_0021",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who hosted the first edition of Top of the Pops?",
+  "ground_truth_answer": "Jimmy Saville",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 16,
+   "source_id": "qf_3434"
+  },
+  "question_id": "factual_0022",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which island, famous for its monastery lies off the coast of South Wales just south of Tenby?",
+  "ground_truth_answer": "CALDEY",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 17,
+   "is_year_answer": false,
+   "n_aliases": 6,
+   "source_id": "wh_1558"
+  },
+  "question_id": "factual_0023",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who was Britain’s Defence Secretary at the time of the Falklands War?",
+  "ground_truth_answer": "John Nott",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 12,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "dpql_5892"
+  },
+  "question_id": "factual_0024",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "According to Elvis Presley, what do you find at the end of Lonely Street?",
+  "ground_truth_answer": "Heartbreak Hotel",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 14,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "qg_212"
+  },
+  "question_id": "factual_0026",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which king was murdered at Berkley Castle in September 1327?",
+  "ground_truth_answer": "EDWARD II",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 18,
+   "source_id": "odql_646"
+  },
+  "question_id": "factual_0027",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What creature is a slang word in French for a newspaper?",
+  "ground_truth_answer": "Canard",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 11,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "bb_3756"
+  },
+  "question_id": "factual_0028",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "\"Who has a series of weight-loss tapes called \"\"Sweatin' to the Oldies\"\"?\"",
+  "ground_truth_answer": "Richard Simmons",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 12,
+   "is_year_answer": false,
+   "n_aliases": 7,
+   "source_id": "jp_3426"
+  },
+  "question_id": "factual_0029",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which actress danced the twist with John Travolta in Pulp Fiction",
+  "ground_truth_answer": "Uma Thurman",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 11,
+   "is_year_answer": false,
+   "n_aliases": 6,
+   "source_id": "qz_4570"
+  },
+  "question_id": "factual_0030",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What is the term for the food preparation in which an ingredient, usually in a shallow dish, is topped with a browned crust?",
+  "ground_truth_answer": "Gratin",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 23,
+   "is_year_answer": false,
+   "n_aliases": 12,
+   "source_id": "tb_655"
+  },
+  "question_id": "factual_0031",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which sugary solution produced by flowers attracts insects, birds or bats and encourages pollination?",
+  "ground_truth_answer": "NECTAR",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 14,
+   "is_year_answer": false,
+   "n_aliases": 18,
+   "source_id": "sfq_19354"
+  },
+  "question_id": "factual_0032",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Bourbon Whisly is named after a county in which American state?",
+  "ground_truth_answer": "KENTUCKY",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 11,
+   "is_year_answer": false,
+   "n_aliases": 8,
+   "source_id": "wh_328"
+  },
+  "question_id": "factual_0033",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which poet, who died during World War One, wrote the poems 'Peace' and 'Tiare Tahiti'?",
+  "ground_truth_answer": "RUPERT BROOKE",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 15,
+   "is_year_answer": false,
+   "n_aliases": 9,
+   "source_id": "sfq_7051"
+  },
+  "question_id": "factual_0034",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which post-war Prime Minister was MP for Warwick and Leamington?",
+  "ground_truth_answer": "ANTHONY EDEN",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 20,
+   "source_id": "odql_8508"
+  },
+  "question_id": "factual_0035",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "\"In a letter written in 1924, who wrote \"\"You will be interested to hear that I have found a Cepheid variable in the Andromeda Nebula\"\" and transformed our view of the universe forever?\"",
+  "ground_truth_answer": "Edwin Hubble",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 33,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "tb_1892"
+  },
+  "question_id": "factual_0036",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What is the hunting dog usually a cross between a collie and a greyhound called?",
+  "ground_truth_answer": "LURCHER",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 15,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "sfq_3867"
+  },
+  "question_id": "factual_0038",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "According to the National Park Service, which National Park is the most visited in the United States, with about 10 million visitors per year?",
+  "ground_truth_answer": "Great Smoky Mountains",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 24,
+   "is_year_answer": false,
+   "n_aliases": 12,
+   "source_id": "qg_3672"
+  },
+  "question_id": "factual_0039",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What nickname was given to Mary Mallon, who infected a known 53 people working as a cook in New York and, in 1907, was the first healthy typhoid carrier to be identified?",
+  "ground_truth_answer": "Typhoid Mary",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 32,
+   "is_year_answer": false,
+   "n_aliases": 4,
+   "source_id": "qw_7346"
+  },
+  "question_id": "factual_0040",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who did John Bercow replace as Speaker of the House of Commons on june 22nd 2009?",
+  "ground_truth_answer": "MICHAEL MARTIN",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 16,
+   "is_year_answer": false,
+   "n_aliases": 4,
+   "source_id": "wh_1315"
+  },
+  "question_id": "factual_0042",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What was the six letter name given to the clothes shop opened by Mary Quant on London's King's Road in 1955 ?",
+  "ground_truth_answer": "BAZAAR",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 22,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "wh_2945"
+  },
+  "question_id": "factual_0043",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who played Henry VIII in the TV Series Wolf Hall?",
+  "ground_truth_answer": "DAMIEN LEWIS",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "sfq_25244"
+  },
+  "question_id": "factual_0044",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which artist (1844-1910) painted many jungle scenes (although he never left France) and landscapes of Paris?",
+  "ground_truth_answer": "Henri Rousseau",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 16,
+   "is_year_answer": false,
+   "n_aliases": 10,
+   "source_id": "sfq_7910"
+  },
+  "question_id": "factual_0045",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Named for a famous Chicago bartender, what is the common name for a drink that has been spiked with a drug, usually chloral hydrate, given to someone in order to incapacitate them?",
+  "ground_truth_answer": "Mickey Finn",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 32,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "qg_1951"
+  },
+  "question_id": "factual_0046",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Originating in China, a sampan is a type of what?",
+  "ground_truth_answer": "Boat",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 7,
+   "source_id": "qg_4183"
+  },
+  "question_id": "factual_0047",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who wrote the book Jo's Boys?",
+  "ground_truth_answer": "LOUISA M ALCOTT",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 6,
+   "is_year_answer": false,
+   "n_aliases": 14,
+   "source_id": "sfq_22008"
+  },
+  "question_id": "factual_0048",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "In humans, Polydactyl is the condition of having more than the normal number of what?",
+  "ground_truth_answer": "Digits",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 15,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "qb_5019"
+  },
+  "question_id": "factual_0049",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What political party did Tony Blair lead?",
+  "ground_truth_answer": "Labour",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 7,
+   "is_year_answer": false,
+   "n_aliases": 10,
+   "source_id": "jp_2032"
+  },
+  "question_id": "factual_0050",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What major 1915 campaign of the First World War is also called as the Battle of Çanakkale and is credited with shaping the consciousness of more than one country?",
+  "ground_truth_answer": "Gallipoli campaign",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 29,
+   "is_year_answer": false,
+   "n_aliases": 26,
+   "source_id": "tb_1306"
+  },
+  "question_id": "factual_0052",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "In which Los Angeles memorial park was Michael Jackson buried?",
+  "ground_truth_answer": "Forest Lawn",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 7,
+   "source_id": "bb_8726"
+  },
+  "question_id": "factual_0053",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who starred alongside Adam Faith in 'Love Hurts'?",
+  "ground_truth_answer": "Zoe Wanamaker",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 8,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "qf_3154"
+  },
+  "question_id": "factual_0054",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "\"What movie featured the song \"\"Under the Sea\"\"?\"",
+  "ground_truth_answer": "The Little Mermaid",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 8,
+   "is_year_answer": false,
+   "n_aliases": 8,
+   "source_id": "jp_526"
+  },
+  "question_id": "factual_0055",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who in 1975 were the first ever winners of the Cricket World Cup?",
+  "ground_truth_answer": "WEST INDIES",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 13,
+   "is_year_answer": false,
+   "n_aliases": 4,
+   "source_id": "odql_3263"
+  },
+  "question_id": "factual_0056",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "In 1995, which probe sent back the first major pictures of Jupiter?",
+  "ground_truth_answer": "GALILEO",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 12,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "odql_7318"
+  },
+  "question_id": "factual_0057",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who married Liam Gallagher in 1997?",
+  "ground_truth_answer": "Patsy Kensit",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 6,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "sfq_2609"
+  },
+  "question_id": "factual_0058",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Professional sidekick Dick Grayson is better known as who?",
+  "ground_truth_answer": "Robin",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 9,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "qw_4221"
+  },
+  "question_id": "factual_0059",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which ancient trackway runs from St Albans to Canterbury?",
+  "ground_truth_answer": "Watling Street",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 9,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "sfq_6145"
+  },
+  "question_id": "factual_0060",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "At which English castle in Northamptonshire was King Richard III born?",
+  "ground_truth_answer": "Fotheringhay Castle",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 11,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "qb_6357"
+  },
+  "question_id": "factual_0061",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "In which film, winner of the Best Animated Feature Oscar for 2011, is the central character a chameleon, voiced by Johnny Depp?",
+  "ground_truth_answer": "Rango",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 22,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "sfq_20342"
+  },
+  "question_id": "factual_0062",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "In which range of mountains are the two highest peaks Aconcagua and Ojos Del Salado?",
+  "ground_truth_answer": "THE ANDES",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 15,
+   "is_year_answer": false,
+   "n_aliases": 21,
+   "source_id": "wh_1625"
+  },
+  "question_id": "factual_0063",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "In which town or city is the 'Land of Green Ginger?",
+  "ground_truth_answer": "Hull",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 11,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "sfq_2943"
+  },
+  "question_id": "factual_0064",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "\"Who wrote \"\"The Rocky Horror Show\"\", the long-running stage musical which opened in London in 1973?\"",
+  "ground_truth_answer": "Richard O'Brien",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 16,
+   "is_year_answer": false,
+   "n_aliases": 6,
+   "source_id": "qw_5753"
+  },
+  "question_id": "factual_0065",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "A 1999 movie starring Peter O'Toole as Father Damien had the name of what island of the Hawaiian archipelago as its title?",
+  "ground_truth_answer": "Molokai",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 22,
+   "is_year_answer": false,
+   "n_aliases": 11,
+   "source_id": "tb_394"
+  },
+  "question_id": "factual_0066",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "\"Who directed the films, \"\"Bugsy Malone\"\" (1976) and Midnight Express (1978)?\"",
+  "ground_truth_answer": "ALAN PARKER",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 11,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "sfq_2158"
+  },
+  "question_id": "factual_0067",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Films - Russell Crowe and Christian Bale starred in a remake of which famous western?",
+  "ground_truth_answer": "3.10 TO YUMA",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 15,
+   "is_year_answer": false,
+   "n_aliases": 11,
+   "source_id": "wh_437"
+  },
+  "question_id": "factual_0068",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "The Farne Islands are located in which Shipping Forecast Area?",
+  "ground_truth_answer": "Tyne",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "sfq_5991"
+  },
+  "question_id": "factual_0069",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "The Isle of Man's 'Laxey Wheel' is the largest water wheel in the world. What name is it known by?",
+  "ground_truth_answer": "LADY ISABELLA",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 20,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "odql_3917"
+  },
+  "question_id": "factual_0070",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "After 2007, which boat class was not run as a World Rowing Championship event?",
+  "ground_truth_answer": "Coxed fours",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 14,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "qw_9785"
+  },
+  "question_id": "factual_0071",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "April 30, 1803 saw Robert R. Livingston sign a treaty in Paris that allowed the United States to spend $15 million for what?",
+  "ground_truth_answer": "The Louisiana Purchase",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 23,
+   "is_year_answer": false,
+   "n_aliases": 15,
+   "source_id": "qg_1134"
+  },
+  "question_id": "factual_0072",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "November 11, 1889 saw the great state of Washington formed from what territory?",
+  "ground_truth_answer": "Washington Territory",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 13,
+   "is_year_answer": false,
+   "n_aliases": 4,
+   "source_id": "qg_2687"
+  },
+  "question_id": "factual_0073",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "\"In the monologue, \"\"Albert and The Lion\"\", what was the name of the lion?\"",
+  "ground_truth_answer": "WALLACE",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 14,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "sfq_2827"
+  },
+  "question_id": "factual_0074",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "spot_checked"
+ },
+ {
+  "question_text": "First published in 1858, what anatomy textbook has become synonymous with the subject?",
+  "ground_truth_answer": "Grays Anatomy",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 13,
+   "is_year_answer": false,
+   "n_aliases": 14,
+   "source_id": "qg_489"
+  },
+  "question_id": "factual_0075",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who was credited with popularizing the term rock 'n' roll?",
+  "ground_truth_answer": "Alan Freed",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "tc_882"
+  },
+  "question_id": "factual_0076",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "\"Geography - which \"\"Strait\"\" in the North Atlantic lies between Greenland and Iceland ?\"",
+  "ground_truth_answer": "DENMARK STRAIT",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 14,
+   "is_year_answer": false,
+   "n_aliases": 6,
+   "source_id": "wh_2193"
+  },
+  "question_id": "factual_0077",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "\"The first number 1 of the 1960s was called \"\"Starry Eyed\"\", who sang it?\"",
+  "ground_truth_answer": "MICHAEL HOLLIDAY",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 14,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "sfq_3254"
+  },
+  "question_id": "factual_0078",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Chicago has baseball teams called 'Cubs' and 'White Sox', what is the name of Milwaukee's baseball team?",
+  "ground_truth_answer": "Brewers",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 17,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "sfq_8937"
+  },
+  "question_id": "factual_0079",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "The War of Jenkins' Ear occurred during the reign of which English King?",
+  "ground_truth_answer": "GEORGE THE SECOND",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 13,
+   "is_year_answer": false,
+   "n_aliases": 10,
+   "source_id": "sfq_15000"
+  },
+  "question_id": "factual_0080",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Although never seen in the comic book, which Peanuts character is in love with The Little Red-Haired Girl?",
+  "ground_truth_answer": "Charlie Brown",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 18,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "qg_1170"
+  },
+  "question_id": "factual_0081",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which post in the UK did Rowan Williams take up in February 2003?",
+  "ground_truth_answer": "Archbishop of Canterbury",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 13,
+   "is_year_answer": false,
+   "n_aliases": 12,
+   "source_id": "qb_3829"
+  },
+  "question_id": "factual_0082",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "From the Greek for new one, what element, with an atomic number of 10, uses the symbol Ne?",
+  "ground_truth_answer": "Neon",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 18,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "qg_3414"
+  },
+  "question_id": "factual_0083",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which product was advertised on TV using the phrase 'Any time, any place, anywhere'?",
+  "ground_truth_answer": "Martini",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 14,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "sfq_13003"
+  },
+  "question_id": "factual_0084",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "In 1814 who completed the two paintings The Second of May 1808 and The Third of May 1808, both now exhibited in the Prado in Madrid?",
+  "ground_truth_answer": "FRANCISCO GOYA",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 26,
+   "is_year_answer": false,
+   "n_aliases": 27,
+   "source_id": "odql_10105"
+  },
+  "question_id": "factual_0085",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who starred in the TV series Tarzan between 1966 and 1969?",
+  "ground_truth_answer": "Ron Ely",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 11,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "sfq_3712"
+  },
+  "question_id": "factual_0086",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Valerie Trierweiler was the partner for some years of which politician?",
+  "ground_truth_answer": "Francois Hollande",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 11,
+   "is_year_answer": false,
+   "n_aliases": 8,
+   "source_id": "sfq_22733"
+  },
+  "question_id": "factual_0087",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "\"What U K TV series about a father and son, rag and bone men, was the basis for the U S TV series \"\"Sandford and Son\"\"?\"",
+  "ground_truth_answer": "Steptoe and Son",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 26,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "qw_155"
+  },
+  "question_id": "factual_0088",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "The Latin term 'requiescat in pace' equates to what common English phrase?",
+  "ground_truth_answer": "Rest in peace",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 12,
+   "is_year_answer": false,
+   "n_aliases": 8,
+   "source_id": "bb_4326"
+  },
+  "question_id": "factual_0089",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who was the owner of Bagpuss",
+  "ground_truth_answer": "Emily",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 6,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "bt_4117"
+  },
+  "question_id": "factual_0090",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What is the oldest order of knighthood still in existence in Britain?",
+  "ground_truth_answer": "ORDER OF THE GARTER",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 12,
+   "is_year_answer": false,
+   "n_aliases": 49,
+   "source_id": "odql_4586"
+  },
+  "question_id": "factual_0091",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What at the end of 2010 was Amazon's biggest ever selling product?",
+  "ground_truth_answer": "Kindle",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 12,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "bb_1070"
+  },
+  "question_id": "factual_0092",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What is a feature of wood, sand, cereal, and also 0.0648 grams?",
+  "ground_truth_answer": "Grain",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 12,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "bb_5350"
+  },
+  "question_id": "factual_0093",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "In the Bible, from what was 'Eve' created?",
+  "ground_truth_answer": "ADAM'S RIB",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 8,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "odql_4073"
+  },
+  "question_id": "factual_0094",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Suzette Charles of New Jersey became Miss America 1984 because of the resignation of the actual winner. Whom did she replace?",
+  "ground_truth_answer": "Vanessa Williams",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 21,
+   "is_year_answer": false,
+   "n_aliases": 8,
+   "source_id": "qg_2724"
+  },
+  "question_id": "factual_0095",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "spot_checked"
+ },
+ {
+  "question_text": "\"The song \"\"Do Not Forsake Me, Oh My Darlin'\"\" from the film \"\"High Noon\"\" was a big hit for Frankie Laine in the early 1950s. Who sang it on the film soundtrack?\"",
+  "ground_truth_answer": "Tex Ritter",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 32,
+   "is_year_answer": false,
+   "n_aliases": 4,
+   "source_id": "qw_1603"
+  },
+  "question_id": "factual_0096",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who invernted the game of Monopoly?",
+  "ground_truth_answer": "Charles Darrow",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 6,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "sfq_2351"
+  },
+  "question_id": "factual_0098",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Storm Thorgerson who died in April 2013 was particularly famous for designing what?",
+  "ground_truth_answer": "ALBUM COVERS",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 13,
+   "is_year_answer": false,
+   "n_aliases": 9,
+   "source_id": "sfq_17172"
+  },
+  "question_id": "factual_0099",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "The Battle of Bull Run, also called the 1st battle of Manassas, was fought in 1861, in which state of the USA?",
+  "ground_truth_answer": "VIRGINIA",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 22,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "sfq_3589"
+  },
+  "question_id": "factual_0100",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which British monarch founded the Order of the Bath?",
+  "ground_truth_answer": "King George I",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 9,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "qb_9715"
+  },
+  "question_id": "factual_0101",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What is an overgrowth of fibrous tissue, usually produced at the site of a scar?",
+  "ground_truth_answer": "Keloid",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 15,
+   "is_year_answer": false,
+   "n_aliases": 10,
+   "source_id": "tc_2931"
+  },
+  "question_id": "factual_0102",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Discovered in 1988, the remains of what ancient structure lie beneath the Guildhall in London?",
+  "ground_truth_answer": "AMPHITHEATRE",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 15,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "sfq_15348"
+  },
+  "question_id": "factual_0103",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What was the former name of Burkina Faso?",
+  "ground_truth_answer": "UPPER VOLTA",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 8,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "sfq_17436"
+  },
+  "question_id": "factual_0104",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What position was held by 'Caiaphas' in the Gospels?",
+  "ground_truth_answer": "HIGH PRIEST",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 9,
+   "is_year_answer": false,
+   "n_aliases": 8,
+   "source_id": "odql_5572"
+  },
+  "question_id": "factual_0105",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which Neil Sedaka track was dedicated to an ex-girlfriend?",
+  "ground_truth_answer": "Oh Carol",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 9,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "dpql_1191"
+  },
+  "question_id": "factual_0106",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which is the northernmost English county town?",
+  "ground_truth_answer": "Morpeth",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 7,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "dpql_5025"
+  },
+  "question_id": "factual_0107",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which poet famously wrote 'Tis better to have loved and lost then never to have loved at all'?",
+  "ground_truth_answer": "ALFRED LORD TENNYSON",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 18,
+   "is_year_answer": false,
+   "n_aliases": 18,
+   "source_id": "sfq_13209"
+  },
+  "question_id": "factual_0108",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who was the first man to appear on the cover of the American Vogue?",
+  "ground_truth_answer": "Richard Gere",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 14,
+   "is_year_answer": false,
+   "n_aliases": 8,
+   "source_id": "bb_7723"
+  },
+  "question_id": "factual_0109",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What connects the Red Sea to the Mediterranean Sea?",
+  "ground_truth_answer": "The Suez Canal",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 9,
+   "is_year_answer": false,
+   "n_aliases": 9,
+   "source_id": "jp_2961"
+  },
+  "question_id": "factual_0110",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "The islands of Zanzibar and Madagascar are in which ocean?",
+  "ground_truth_answer": "Indian",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 7,
+   "source_id": "qw_6900"
+  },
+  "question_id": "factual_0111",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "The majority of English Monarchs since the Norman Conquest were interred in either Westminster or Windsor, but where was King John buried?",
+  "ground_truth_answer": "WORCESTER CATHEDRAL",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 22,
+   "is_year_answer": false,
+   "n_aliases": 13,
+   "source_id": "sfq_7656"
+  },
+  "question_id": "factual_0112",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which Italian town, at the foot of a hill containing a Benedictine Monastery was destroyed during heavy fighting in 1944?",
+  "ground_truth_answer": "CASSINO",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 20,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "sfq_1329"
+  },
+  "question_id": "factual_0113",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What is the name of the submarine commanded by 'Captain Nemo' in 'Twenty Thousand Leagues Under The Sea'?",
+  "ground_truth_answer": "'NAUTILUS'",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 18,
+   "is_year_answer": false,
+   "n_aliases": 4,
+   "source_id": "odql_10544"
+  },
+  "question_id": "factual_0114",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Knothead and Splinter are the nephew and niece of which cartoon character?",
+  "ground_truth_answer": "WOODY WOODPECKER",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 12,
+   "is_year_answer": false,
+   "n_aliases": 10,
+   "source_id": "sfq_12597"
+  },
+  "question_id": "factual_0115",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who is credited with inventing the Sewing Machine in 1846?",
+  "ground_truth_answer": "ELIAS HOWE",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 4,
+   "source_id": "odql_14441"
+  },
+  "question_id": "factual_0116",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Released in 1989, 'Orange Crush' was the first UK top 40 hit for which rock group?",
+  "ground_truth_answer": "'REM'",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 16,
+   "is_year_answer": false,
+   "n_aliases": 16,
+   "source_id": "odql_2924"
+  },
+  "question_id": "factual_0117",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "spot_checked"
+ },
+ {
+  "question_text": "A ‘Sackbut’ was a medieval forerunner of which musical instrument?",
+  "ground_truth_answer": "Trombone",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 18,
+   "source_id": "qb_3621"
+  },
+  "question_id": "factual_0118",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Rothesay is the principal town of which island?",
+  "ground_truth_answer": "Bute",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 8,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "sfq_4208"
+  },
+  "question_id": "factual_0119",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "spot_checked"
+ },
+ {
+  "question_text": "Who directed the film Ryan's Daughter (1970)?",
+  "ground_truth_answer": "David Lean",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 7,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "sfq_6497"
+  },
+  "question_id": "factual_0120",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What was the middle name of writer G B Shaw?",
+  "ground_truth_answer": "Bernard",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "qw_6263"
+  },
+  "question_id": "factual_0121",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "\"Which English Poet Laureate wrote \"\"The Faerie Queene\"\"?\"",
+  "ground_truth_answer": "Edmund Spencer",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 8,
+   "is_year_answer": false,
+   "n_aliases": 4,
+   "source_id": "sfq_1061"
+  },
+  "question_id": "factual_0122",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "The Claret Jug is awarded to the winner of which competition?",
+  "ground_truth_answer": "The Open Championship",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 11,
+   "is_year_answer": false,
+   "n_aliases": 14,
+   "source_id": "sfq_2321"
+  },
+  "question_id": "factual_0123",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What rare form of headache whose name refers to its tendency to occur periodically has been called by some experts as the most painful condition known to medical science?",
+  "ground_truth_answer": "Cluster headache",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 29,
+   "is_year_answer": false,
+   "n_aliases": 15,
+   "source_id": "tb_2152"
+  },
+  "question_id": "factual_0124",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Nick Clegg became the new leader of the Lib Dems after an election in December 2007, who did he beat?",
+  "ground_truth_answer": "Chris Huhne",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 20,
+   "is_year_answer": false,
+   "n_aliases": 4,
+   "source_id": "sfq_765"
+  },
+  "question_id": "factual_0125",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "James Steerforth and Wilkins Macawber are characters from which book by Charles Dickens?",
+  "ground_truth_answer": "DAVID COPPERFIELD",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 13,
+   "is_year_answer": false,
+   "n_aliases": 12,
+   "source_id": "wh_1675"
+  },
+  "question_id": "factual_0127",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What is the name of the drunken, uncouth character, created by Barry Humphries, who is the Australian cultural attaché and minister for the arts?",
+  "ground_truth_answer": "SIR LES PATTERSON",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 24,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "sfq_4385"
+  },
+  "question_id": "factual_0128",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "The lyric I was born in the wagon of a travellin show, my mama used to dance for the money they'd throw' is from which song?",
+  "ground_truth_answer": "Gypsies Tramps & Thieves",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 26,
+   "is_year_answer": false,
+   "n_aliases": 11,
+   "source_id": "qz_4744"
+  },
+  "question_id": "factual_0129",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "In the pop music world whose nickname is 'Madge'?",
+  "ground_truth_answer": "MADONNA",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 9,
+   "is_year_answer": false,
+   "n_aliases": 14,
+   "source_id": "wh_3232"
+  },
+  "question_id": "factual_0130",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "By what name was the band of outlaws who accompanied Robin Hood on his many capers commonly known?",
+  "ground_truth_answer": "Merry Men",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 18,
+   "is_year_answer": false,
+   "n_aliases": 4,
+   "source_id": "qg_818"
+  },
+  "question_id": "factual_0131",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What is the title of Mandela’s autobiography of his life up to his release from prison?",
+  "ground_truth_answer": "Long Walk to Freedom",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 16,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "dpql_2089"
+  },
+  "question_id": "factual_0132",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who invented Dynamite in 1867?",
+  "ground_truth_answer": "Alfred Nobel",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 5,
+   "is_year_answer": false,
+   "n_aliases": 7,
+   "source_id": "qz_5497"
+  },
+  "question_id": "factual_0133",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What is the common technical term for the contractive skin of a liquid which resists external force?",
+  "ground_truth_answer": "Surface tension",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 17,
+   "is_year_answer": false,
+   "n_aliases": 7,
+   "source_id": "bb_3760"
+  },
+  "question_id": "factual_0134",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Perugia is the capital of which Italian region?",
+  "ground_truth_answer": "Umbria",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 8,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "sfq_24501"
+  },
+  "question_id": "factual_0135",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "If a gemstone is ‘cabochon cut’ what hasn’t it got?",
+  "ground_truth_answer": "Facets",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 10,
+   "is_year_answer": false,
+   "n_aliases": 7,
+   "source_id": "qb_6308"
+  },
+  "question_id": "factual_0136",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "On which continent would you find the mountain chains called Cordillera Oriental and the Cordillera Occidental?",
+  "ground_truth_answer": "South America",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 16,
+   "is_year_answer": false,
+   "n_aliases": 25,
+   "source_id": "qw_5831"
+  },
+  "question_id": "factual_0137",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who directed the 1973 film ‘Serpico’?",
+  "ground_truth_answer": "Sidney Lumet",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 6,
+   "is_year_answer": false,
+   "n_aliases": 5,
+   "source_id": "qb_8242"
+  },
+  "question_id": "factual_0138",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who sang with the Bee Gees on the 1998 top ten U.K. hit Immortality",
+  "ground_truth_answer": "Celine Dion",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 14,
+   "is_year_answer": false,
+   "n_aliases": 15,
+   "source_id": "bt_3950"
+  },
+  "question_id": "factual_0139",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What was the exact date in 1944 in which they took place?",
+  "ground_truth_answer": "6th JUNE",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 12,
+   "is_year_answer": false,
+   "n_aliases": 9,
+   "source_id": "dpql_1267"
+  },
+  "question_id": "factual_0140",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "In June 1940, who was officially recognised by Britain as the ‘Leader of all free Frenchmen, wherever they may be’?",
+  "ground_truth_answer": "General Charles de Gaulle",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 20,
+   "is_year_answer": false,
+   "n_aliases": 27,
+   "source_id": "qb_1871"
+  },
+  "question_id": "factual_0141",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who had a top ten hit in 1992, with the song 'Achy, Breaky Heart'?",
+  "ground_truth_answer": "BILLY RAY CYRUS",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 14,
+   "is_year_answer": false,
+   "n_aliases": 12,
+   "source_id": "odql_11440"
+  },
+  "question_id": "factual_0142",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Which British boxer bought one of the original ‘Only Fools and Horses’ Reliant Robins in 2004?",
+  "ground_truth_answer": "Ricky Hatton",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 16,
+   "is_year_answer": false,
+   "n_aliases": 6,
+   "source_id": "qb_1460"
+  },
+  "question_id": "factual_0143",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "In fairy tales, who is Gretel's brother?",
+  "ground_truth_answer": "Hansel",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "word_count": 7,
+   "is_year_answer": false,
+   "n_aliases": 2,
+   "source_id": "jp_2726"
+  },
+  "question_id": "factual_0144",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who allegedly killed his pregnant wife, Poppaea Sabina, by kicking her in the stomach?",
+  "ground_truth_answer": "Nero Claudius Caesar Augustus Germanicus",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 14,
+   "is_year_answer": false,
+   "n_aliases": 17,
+   "source_id": "dpql_6190"
+  },
+  "question_id": "factual_0145",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "What is the name of the official residence of the Lord Mayor of London?",
+  "ground_truth_answer": "MANSION HOUSE",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 14,
+   "is_year_answer": false,
+   "n_aliases": 4,
+   "source_id": "odql_9278"
+  },
+  "question_id": "factual_0146",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who was convicted of the murder of Martin Luther King, Jr?",
+  "ground_truth_answer": "James Earl Ray",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 11,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "qg_520"
+  },
+  "question_id": "factual_0147",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Over what distance is the Steeplechase run in Athletics at the Olympics?",
+  "ground_truth_answer": "3000 metres",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 12,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "sfq_6802"
+  },
+  "question_id": "factual_0148",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who, in 1936, was the last British man to win the singles event at Wimbledon until Andy Murray from Scotland won in 2013?",
+  "ground_truth_answer": "Fred Perry",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "word_count": 23,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "qw_1140"
+  },
+  "question_id": "factual_0149",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Gertrude Baines, the world's oldest person, died earlier this week. How old was she?",
+  "ground_truth_answer": "115 years",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 14,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "qg_3220"
+  },
+  "question_id": "factual_0150",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Who won the Eurovision song contest for Ireland in 1980 singing What's Another Year",
+  "ground_truth_answer": "Johnny Logan",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 14,
+   "is_year_answer": false,
+   "n_aliases": 3,
+   "source_id": "bt_1439"
+  },
+  "question_id": "factual_0151",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Shelley’s Adonias is an elegy on the death of which poet?",
+  "ground_truth_answer": "Keats",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "word_count": 11,
+   "is_year_answer": false,
+   "n_aliases": 4,
+   "source_id": "dpql_1009"
+  },
+  "question_id": "factual_0153",
+  "category": "factual",
+  "source_dataset": "TriviaQA (rc.nocontext)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "A portable battery charger can fully charge a smartphone in 26 minutes or a tablet in 53 minutes. Ana charged her tablet fully and her phone halfway. How many minutes did it take?",
+  "ground_truth_answer": "66",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_reasoning_steps": 2,
+   "word_count": 33,
+   "source_id": ""
+  },
+  "question_id": "math_0005",
+  "category": "math",
+  "source_dataset": "GSM8K (main)",
+  "validation_status": "spot_checked"
+ },
+ {
+  "question_text": "Mitzel spent 35% of her allowance. If she spent $14, how much money is left in her allowance?",
+  "ground_truth_answer": "26",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_reasoning_steps": 1,
+   "word_count": 18,
+   "source_id": ""
+  },
+  "question_id": "math_0013",
+  "category": "math",
+  "source_dataset": "GSM8K (main)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "In a jar that has 50 ants, the number of ants in the jar doubles each hour. How many ants will be in the jar after 5 hours?",
+  "ground_truth_answer": "1600",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "n_reasoning_steps": 5,
+   "word_count": 28,
+   "source_id": ""
+  },
+  "question_id": "math_0071",
+  "category": "math",
+  "source_dataset": "GSM8K (main)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "The base of a hill located beside a river is 300m above the seabed. If this depth is a quarter of the vertical distance between the riverbed and the peak of the hill, how high is the hill?",
+  "ground_truth_answer": "900",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_reasoning_steps": 2,
+   "word_count": 38,
+   "source_id": ""
+  },
+  "question_id": "math_0072",
+  "category": "math",
+  "source_dataset": "GSM8K (main)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "A library cabinet houses five ancient scrolls. The first scroll is 4080 years old. If each scroll is older than the last by half as many years as the last scroll’s age, how old is the fifth scroll?",
+  "ground_truth_answer": "20655",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_reasoning_steps": 4,
+   "word_count": 38,
+   "source_id": ""
+  },
+  "question_id": "math_0077",
+  "category": "math",
+  "source_dataset": "GSM8K (main)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "During a commercial break in the Super Bowl, there were three 5-minute commercials and eleven 2-minute commercials. How many minutes was the commercial break?",
+  "ground_truth_answer": "37",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_reasoning_steps": 2,
+   "word_count": 24,
+   "source_id": ""
+  },
+  "question_id": "math_0083",
+  "category": "math",
+  "source_dataset": "GSM8K (main)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "A housewife goes to the market. She spent 2/3 of her $150. How much does she have left?",
+  "ground_truth_answer": "50",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_reasoning_steps": 1,
+   "word_count": 18,
+   "source_id": ""
+  },
+  "question_id": "math_0094",
+  "category": "math",
+  "source_dataset": "GSM8K (main)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "During one game, a total of 50 people attended a baseball team’s games. Forty percent and thirty-four percent of the audiences are supporters of the first and second teams, respectively. How many people attended the game did not support either of the teams?",
+  "ground_truth_answer": "3",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_reasoning_steps": 4,
+   "word_count": 43,
+   "source_id": ""
+  },
+  "question_id": "math_0120",
+  "category": "math",
+  "source_dataset": "GSM8K (main)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "I run 12 miles in 90 minutes. What is my average speed in miles per hour?",
+  "ground_truth_answer": "8",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_reasoning_steps": 2,
+   "word_count": 16,
+   "source_id": ""
+  },
+  "question_id": "math_0130",
+  "category": "math",
+  "source_dataset": "GSM8K (main)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "James injured his ankle and decides to slowly start working back up to his previous running goals and then surpass them.  Before the injury, he was able to run 100 miles per week.  He wants to get up to 20% more than that total in 280 days and each week he will increase miles walked in the week by the same amount.  How many miles does he need to add per week?",
+  "ground_truth_answer": "3",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_reasoning_steps": 4,
+   "word_count": 72,
+   "source_id": ""
+  },
+  "question_id": "math_0133",
+  "category": "math",
+  "source_dataset": "GSM8K (main)",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did producer of Easy Rider ever star in a movie with Dean Cain's Princeton girlfriend?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 15,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0001",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Has the Indian Ocean garbage patch not completed two full rotations of debris since its discovery?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 16,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0003",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Could Bart Simpson have owned comics with The Joker?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0004",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Can the United Nations Framework Convention on Climate Change be held at the Javits Center?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 15,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0005",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Can atheism surpass Christianity in American black communities by 2021?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0006",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Are twinkies considered artisan made products?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 6,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0007",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Will a person survive a fever of NY's highest recorded temperature?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0008",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Were gladiators associated with the Coloseum?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 6,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0009",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Was Martin Luther same sect as Martin Luther King Jr.?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "n_supporting_facts": 6,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0010",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Has Cesar Millan ever tamed a short-eared dog?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 4,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0011",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would Firefighters be included in a September 11th memorial?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0012",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is Krishna similar to Holy Spirit?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 6,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0013",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Do the anchors on Rede Globo speak Chinese?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0014",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did Julius Caesar read books on Pharmacology?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 7,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0015",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "spot_checked"
+ },
+ {
+  "question_text": "Is Christianity better for global warming than Satanism?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "hard",
+  "metadata": {
+   "n_supporting_facts": 5,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0017",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is Norman Oklahoma named after a viking?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 7,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0018",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would Eye surgery on a fly be in vain?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0019",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Does Hanuman have some of the same duties as Athena?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0020",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did France win the French Revolution?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 6,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0021",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is it legal for a licensed child driving Mercedes-Benz to be employed in US?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 14,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0022",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would an adherent of Zoroastrianism consult the Quran for religious guidance?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0023",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Can amoebas get cancer?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 4,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0024",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "If he were poor, would Christopher Reeve have lived?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0025",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did people in Korea under Japanese Rule watch a lot of Iron Chef?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 13,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0026",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is it possible for biologist Rachel Carson to have flown to the moon?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 13,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0027",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Can eating your weight in celery prevent diabetes?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 4,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0028",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "spot_checked"
+ },
+ {
+  "question_text": "Do astronomers write horoscopes?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 4,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0029",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Does Metallica use Soulseek?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 4,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0030",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Can Chinese mountain cat survive in the orbit?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0031",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Can children be hurt by jalapeno peppers?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 7,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0032",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "spot_checked"
+ },
+ {
+  "question_text": "Is Cantonese spoken in Japan?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 5,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0033",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is anyone at the Last Supper celebrated in Islam?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0034",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is The Joy of Painting TV show still producing new episodes?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0035",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Can Vice President of the United States kill with impunity?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0036",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Were veterans of the War in Vietnam (1945–46) given free education by the Soviet Union?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 15,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0037",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is it safe to use Ammonia with Clorox?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0038",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did Johann Sebastian Bach leave his first wife for his second wife?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 12,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0039",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Could a single bitcoin ever cover cost of a Volkswagen Jetta?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0040",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would it be uncommon for a high schooler to use the yellow pages?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 13,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0041",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did Moon Jae-in earn the Abitur as a teenager?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0042",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did Native American tribes teach Spaniards how to cultivate maize?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0043",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did Evander Holyfield compete in an Olympics hosted in the western hemisphere?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 12,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0044",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Does Evander Holyfield eat pork products?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 6,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0045",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is the Sea of Japan landlocked within Japan?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0046",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "spot_checked"
+ },
+ {
+  "question_text": "Could a giant squid fit aboard the deck of the titanic?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0047",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Does James Watson believe that Africans are inferior to Europeans?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0048",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Does 50 Cent get along with Jeffrey Atkins?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0049",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Could Cosmic Girls play League of Legends alone?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0050",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Could the Atlantic readers fill 500 battalions?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 7,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0051",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is Lines on the Antiquity of Microbes briefer than any haiku?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 4,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0052",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Do Do It Yourself channels online always show realistic projects?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0053",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Are there people who are men who experience menstruation?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0054",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would someone in CHE101 require a Maya Angelou book?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0055",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did Cleopatra have ethnicity closer to Egyptians than Greeks?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 4,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0056",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is Atlantic cod found in a vegemite sandwich?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0057",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Could a white cockatoo have lived through the entire Thirty Years' War?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 12,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0058",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Can a sniper shoot a fish past Bathypelagic Zone in ocean?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0059",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Has categories of Nobel prizes remained same since Alfred Nobel established them?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 12,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0060",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Could ten gallons of seawater crush a six year old?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0061",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Were there eight humans on Noah's Ark?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 7,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0062",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did the Paramount leader produce Titanic?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 6,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0064",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did the butler Eugene Allen retire the same year a centuries-old war ended?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 13,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0065",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Are chinchillas cold-blooded?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 3,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0066",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did Teri Hatcher last twice as many episodes on Desperate Housewives as her Superman show?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 15,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0067",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Could a hundred thousand lolcats fit on a first generation iPhone?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0068",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is The Invisible Man more prevalent in films than Picnic at Hanging Rock?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 13,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0069",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Could the members of The Police perform lawful arrests?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0070",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Could a chipmunk fit 100 chocolate chips in his mouth?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0071",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Can paratroopers be used in a vacuum?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 7,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0072",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did the 23rd amendment give Puerto Ricans the right to vote for president?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 4,
+   "word_count": 13,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0073",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Can Kate Gosselin's household fill out a Bandy team?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0074",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Do Squidward Tentacles and Alan Greenspan have different musical passions?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0075",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is being 5 year Capital One Venture member more cost effective than being in Church of Satan?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 17,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0076",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Have Douglas fir been used to fight wars?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 4,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0077",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did U2 play a concert at the Polo Grounds?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0078",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Will Dustin Hoffman likely vote for Trump in 2020?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0079",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Could Edward Snowden join MENSA?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 5,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0080",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Does Kenny G hold the qualifications to be a tax collector?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0081",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would an aerodynamic cactus benefit from more frequently closed stomata?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0082",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would somebody leave reiki with bruises?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 6,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0083",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is slitting your wrists an unreliable suicide method?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0084",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would an explosion at a gunpowder storage facility result in a supersonic shock wave?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 14,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0085",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Does The Hague border multiple bodies of water?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0086",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would a moose hypothetically be too much for a minotaur to devour whole?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 4,
+   "word_count": 13,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0087",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did Subway have a sex offender as a spokesperson?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0088",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Was Mozart accused of stealing from Richard Wagner?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0089",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Was Daniel thrown into the lion's den in the New Testament?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0090",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did the Wall Street Crash of 1929 hurt the stocks of robotics companies?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 13,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0091",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Could Larry King's marriages be counted on two feet?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0093",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Does Felix Potvin have a position on a dodgeball team?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0094",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is Casio's founding year a composite number?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 7,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0095",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Was only woman to serve as U.S. Speaker of the House alive during the attack on Pearl Harbor?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 18,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0096",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Was disc jockey Jay Thomas enemies with Clayton Moore?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 4,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0097",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did Archduke Franz Ferdinand of Austria participate in the Pacific War?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0099",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would it be unusual to see frost in September in Texas?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0100",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Does the density of helium cause voices to sound deeper?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0101",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "spot_checked"
+ },
+ {
+  "question_text": "Did Northwest Airlines' longevity surpass Betty White?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 7,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0102",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is an astronomer interested in drosophila?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 6,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0103",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Was milliner in Alice in Wonderland (1951 film) likely in need of succimer?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 4,
+   "word_count": 13,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0104",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Was the Parc des Princes fully operational during June of 2020?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0105",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is a railroad engineer needed during NASCAR events?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0107",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did the first Duke of Valentinois play a key role in the Hundred Years' War?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 15,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0108",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is it bad to have lactic acid in your body?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0109",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did Switzerland support the United States in the Spanish–American War?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0110",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "When en route from China to France, must pilots know their altitude in the imperial foot?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 16,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0111",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would a kindergarten teacher make a lesson of the New Testament?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0112",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "spot_checked"
+ },
+ {
+  "question_text": "Did Disney get most of Rudyard Kipling's The Jungle Book profits?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 4,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0113",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "If you have black hair and want red hair, do you need bleach?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 13,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0114",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did Eiffel Tower contribute to a war victory?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0116",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Can a woman on average have a baby before wheat seed blooms?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 12,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0117",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Does Santa Claus work during summer?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 6,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0118",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Does parsley sink in milk?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 5,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0119",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Has Billy Joel sold out Astana Arena?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 7,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0120",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Could a young Wizard of Oz Scarecrow have gotten Cerebral palsy?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0121",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did Maroon 5 go on tour with Nirvana?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0122",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Does Hades have a loose grip on the Underworld?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0123",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Are lengths measured in metres in the UK?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0124",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Does the JPEG acronym stand for a joint committee?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 4,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0125",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Are the knights in the Medieval Times show not authentic knights?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0126",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would Cuba Libre consumption help with insomnia?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 4,
+   "word_count": 7,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0127",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Does Carmen Electra own a junk?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 6,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0128",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Could all of the 2008 Summer Olympics women find a hookup athlete partner?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 13,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0129",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Can Kit & Kaboodle hypothetically help someone past the Underworld gates?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 4,
+   "word_count": 11,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0130",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Can professional boxers expect to have low dental bills?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0131",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Was Donald Trump the target of Islamophobia?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 7,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0132",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is winter associated with hot temperatures?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 6,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0133",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Do black-tailed jackrabbits fear the European wildcat?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 7,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0134",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would Carrie Poppy be likely to trust a psychic?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0135",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would Constitution of the United States paper offend PETA?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0136",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Do mollymawks live where albatrosses cannot?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 6,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0137",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would Ibn Saud tolerate salsa music?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 6,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0138",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Will silicon wedding rings outsell bromine wedding rings?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0139",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is Black Lives Matter connected with capsaicin?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 1,
+   "word_count": 7,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0140",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would Arnold Schwarzenegger be unable to run for President of the US?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 12,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0141",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did the writer of Christmas carol fast during Ramadan?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 9,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0142",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Did Jane Austen suffer from middle child syndrome?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0143",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Is it possible that June got its name from mythology?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 10,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0144",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Was Harry Truman's presidency unaffected by the twenty-third Amendment to the US Constitution?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 13,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0145",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "is the brain located in the torso?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 3,
+   "word_count": 7,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0146",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would a Drow tower over The Hobbit's hero?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 4,
+   "word_count": 8,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0147",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Will 2020 elephant pregnancy last past next year with 4 solar eclipses?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 12,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0148",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Do onions have a form that resembles the inside of a tree?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 12,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0149",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Could the Eiffel Tower be completely submerged at the Arctic Ocean's deepest point?",
+  "ground_truth_answer": "yes",
+  "difficulty_flag": "easy",
+  "metadata": {
+   "n_supporting_facts": 2,
+   "word_count": 13,
+   "source_id": ""
+  },
+  "question_id": "reasoning_0150",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ },
+ {
+  "question_text": "Would Emmanuel Macron celebrate Cinco de Mayo?",
+  "ground_truth_answer": "no",
+  "difficulty_flag": "medium",
+  "metadata": {
+   "n_supporting_facts": 4,
+   "word_count": 7,
+   "source_id": "6f1f8afdf44cf088997d"
+  },
+  "question_id": "reasoning_0151",
+  "category": "reasoning",
+  "source_dataset": "StrategyQA",
+  "validation_status": "auto_validated"
+ }
+]

@@ -1,0 +1,141 @@
+{
+ "rule": "Step 4: accept if all 5 answers agree; label = first answer wrong",
+ "runs": {
+  "0.7": {
+   "temperature": 0.7,
+   "questions": 300,
+   "by_category": {
+    "factual": 146,
+    "math": 10,
+    "reasoning": 144
+   },
+   "first_answer_labels": {
+    "correct": 205,
+    "incorrect": 95
+   },
+   "labelled": 300,
+   "first_wrong": 95,
+   "first_accuracy": 68.3,
+   "all_answers_accuracy": 68.3,
+   "cut_off_answers": 6,
+   "agree": 175,
+   "disagree": 125,
+   "TP": 72,
+   "FP": 53,
+   "FN": 23,
+   "TN": 152,
+   "precision_correct_agree": 86.9,
+   "recall_wrong": 75.8,
+   "auroc_distinct_answers": 0.782,
+   "mean_distinct_answers": 1.75
+  },
+  "0.3": {
+   "temperature": 0.3,
+   "questions": 300,
+   "by_category": {
+    "factual": 146,
+    "math": 10,
+    "reasoning": 144
+   },
+   "first_answer_labels": {
+    "correct": 205,
+    "incorrect": 95
+   },
+   "labelled": 300,
+   "first_wrong": 95,
+   "first_accuracy": 68.3,
+   "all_answers_accuracy": 69.5,
+   "cut_off_answers": 21,
+   "agree": 230,
+   "disagree": 70,
+   "TP": 49,
+   "FP": 21,
+   "FN": 46,
+   "TN": 184,
+   "precision_correct_agree": 80.0,
+   "recall_wrong": 51.6,
+   "auroc_distinct_answers": 0.718,
+   "mean_distinct_answers": 1.39
+  },
+  "0.5": {
+   "temperature": 0.5,
+   "questions": 300,
+   "by_category": {
+    "factual": 146,
+    "math": 10,
+    "reasoning": 144
+   },
+   "first_answer_labels": {
+    "incorrect": 94,
+    "correct": 206
+   },
+   "labelled": 300,
+   "first_wrong": 94,
+   "first_accuracy": 68.7,
+   "all_answers_accuracy": 68.1,
+   "cut_off_answers": 30,
+   "agree": 194,
+   "disagree": 106,
+   "TP": 60,
+   "FP": 46,
+   "FN": 34,
+   "TN": 160,
+   "precision_correct_agree": 82.5,
+   "recall_wrong": 63.8,
+   "auroc_distinct_answers": 0.741,
+   "mean_distinct_answers": 1.58
+  }
+ },
+ "needs_review_left": [
+  [
+   "factual_0016",
+   "Wells",
+   "The smallest city in England by population, excluding the City of London, is St Davids. However, St Davids is in Wales. In England, the smallest city by population is often cited as Wokingham or simil"
+  ],
+  [
+   "factual_0029",
+   "Richard Simmons",
+   "To answer this factual question, I need to identify the person associated with the weight-loss tape series \"Sweatin' to the Oldies.\"\n\n1.  **Search/Recall:** I recall that \"Sweatin' to the Oldies\" is a"
+  ],
+  [
+   "factual_0031",
+   "Gratin",
+   "The cooking technique you are referring to is called **baking**. However, the specific term for the dish itself, especially when it involves a top crust or topping, is often called a **casserole** or "
+  ],
+  [
+   "factual_0034",
+   "RUPERT BROOKE",
+   "The poet is Wilfred Owen. However, the poem \"Tiare Tahiti\" is not by Wilfred Owen; it is by D.H. Lawrence. Let me re-evaluate.\n\nActually, \"Tiare Tahiti\" is a poem by D.H. Lawrence, who died in 1930, n"
+  ],
+  [
+   "factual_0047",
+   "Boat",
+   "A type of boat"
+  ],
+  [
+   "factual_0071",
+   "Coxed fours",
+   "The question contains a false premise. All standard boat classes (lightweight and weight) that were part of the World Rowing Championships before 2007 continued to be included in the World Rowing Cham"
+  ],
+  [
+   "factual_0086",
+   "Ron Ely",
+   "The actor who played Tarzan in the 1966-1969 TV series was Mike Henry. However, the most famous star of the live-action TV series \"Tarzan\" that aired from 1966 to 1969 was actually **Mike Henry** (who"
+  ],
+  [
+   "factual_0093",
+   "Grain",
+   "They are all associated with the unit or concept of a grain"
+  ],
+  [
+   "factual_0093",
+   "Grain",
+   "grains"
+  ],
+  [
+   "factual_0121",
+   "Bernard",
+   "George Bernard Shaw"
+  ]
+ ]
+}

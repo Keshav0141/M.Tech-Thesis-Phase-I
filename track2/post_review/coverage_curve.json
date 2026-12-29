@@ -1,0 +1,96 @@
+{
+ "n": 450,
+ "n_correct": 347,
+ "base_accuracy": 77.1,
+ "methods": {
+  "Agreement with answer 1 (k of 5)": {
+   "aurc_error": 0.1015,
+   "accuracy_at": {
+    "50%": 91.6,
+    "70%": 91.6,
+    "80%": 87.6,
+    "90%": 84.3,
+    "100%": 77.1
+   }
+  },
+  "Word overlap (TF-IDF)": {
+   "aurc_error": 0.0829,
+   "accuracy_at": {
+    "50%": 94.7,
+    "70%": 87.9,
+    "80%": 84.4,
+    "90%": 81.7,
+    "100%": 77.1
+   }
+  },
+  "Semantic Entropy": {
+   "aurc_error": 0.1357,
+   "accuracy_at": {
+    "50%": 87.0,
+    "70%": 83.4,
+    "80%": 80.7,
+    "90%": 78.8,
+    "100%": 77.1
+   }
+  },
+  "NumSets": {
+   "aurc_error": 0.1349,
+   "accuracy_at": {
+    "50%": 87.4,
+    "70%": 83.4,
+    "80%": 80.7,
+    "90%": 78.8,
+    "100%": 77.1
+   }
+  }
+ },
+ "oracle_aurc_error": 0.0287,
+ "random_aurc_error": 0.2289,
+ "framework_points": {
+  "Framework, mid-review rules": {
+   "answered": 384,
+   "coverage": 85.3,
+   "accuracy": 82.8,
+   "calls": 1291
+  },
+  "Framework, fixed rules (post-review)": {
+   "answered": 315,
+   "coverage": 70.0,
+   "accuracy": 90.8,
+   "calls": 1640
+  }
+ },
+ "calibration_bins": [
+  {
+   "k": 1,
+   "confidence": 0.2,
+   "n": 42,
+   "accuracy": 0.095
+  },
+  {
+   "k": 2,
+   "confidence": 0.4,
+   "n": 16,
+   "accuracy": 0.562
+  },
+  {
+   "k": 3,
+   "confidence": 0.6,
+   "n": 31,
+   "accuracy": 0.581
+  },
+  {
+   "k": 4,
+   "confidence": 0.8,
+   "n": 47,
+   "accuracy": 0.596
+  },
+  {
+   "k": 5,
+   "confidence": 1.0,
+   "n": 314,
+   "accuracy": 0.917
+  }
+ ],
+ "ece": 0.0961
+}

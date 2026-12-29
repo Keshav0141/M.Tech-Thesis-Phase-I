@@ -1,0 +1,435 @@
+{
+ "n": 450,
+ "n_correct": 347,
+ "n_wrong": 103,
+ "delta": 0.05,
+ "operating_points": [
+  {
+   "name": "No check (accept all 450)",
+   "accepted": 450,
+   "coverage_pct": 100.0,
+   "errors": 103,
+   "emp_error_pct": 22.9,
+   "emp_acc_pct": 77.1,
+   "err_ub95_pct": 26.4,
+   "acc_lb95_pct": 73.6,
+   "acc_lb90_pct": 74.4,
+   "acc_ci95_pct": [
+    72.9,
+    80.9
+   ],
+   "calls": 450
+  },
+  {
+   "name": "Mid-review (P2+MED)",
+   "accepted": 384,
+   "coverage_pct": 85.3,
+   "errors": 66,
+   "emp_error_pct": 17.2,
+   "emp_acc_pct": 82.8,
+   "err_ub95_pct": 20.7,
+   "acc_lb95_pct": 79.3,
+   "acc_lb90_pct": 80.1,
+   "acc_ci95_pct": [
+    78.7,
+    86.5
+   ],
+   "calls": 1291
+  },
+  {
+   "name": "Post-review (A0.30+LN2)",
+   "accepted": 315,
+   "coverage_pct": 70.0,
+   "errors": 29,
+   "emp_error_pct": 9.2,
+   "emp_acc_pct": 90.8,
+   "err_ub95_pct": 12.3,
+   "acc_lb95_pct": 87.7,
+   "acc_lb90_pct": 88.3,
+   "acc_ci95_pct": [
+    87.0,
+    93.7
+   ],
+   "calls": 1640
+  },
+  {
+   "name": "Post-review (A0.30+PPL10)",
+   "accepted": 330,
+   "coverage_pct": 73.3,
+   "errors": 35,
+   "emp_error_pct": 10.6,
+   "emp_acc_pct": 89.4,
+   "err_ub95_pct": 13.8,
+   "acc_lb95_pct": 86.2,
+   "acc_lb90_pct": 86.9,
+   "acc_ci95_pct": [
+    85.6,
+    92.5
+   ],
+   "calls": 1500
+  },
+  {
+   "name": "k=5 on all 450 (2,250 calls)",
+   "accepted": 314,
+   "coverage_pct": 69.8,
+   "errors": 26,
+   "emp_error_pct": 8.3,
+   "emp_acc_pct": 91.7,
+   "err_ub95_pct": 11.3,
+   "acc_lb95_pct": 88.7,
+   "acc_lb90_pct": 89.4,
+   "acc_ci95_pct": [
+    88.1,
+    94.5
+   ],
+   "calls": 2250
+  }
+ ],
+ "k_agreement_bins_ci": [
+  {
+   "k": 1,
+   "confidence": 0.2,
+   "n": 42,
+   "correct": 4,
+   "accuracy": 0.0952,
+   "ci95": [
+    0.0266,
+    0.2262
+   ],
+   "acc_lb95_1sided": 0.0332
+  },
+  {
+   "k": 2,
+   "confidence": 0.4,
+   "n": 16,
+   "correct": 9,
+   "accuracy": 0.5625,
+   "ci95": [
+    0.2988,
+    0.8025
+   ],
+   "acc_lb95_1sided": 0.3334
+  },
+  {
+   "k": 3,
+   "confidence": 0.6,
+   "n": 31,
+   "correct": 18,
+   "accuracy": 0.5806,
+   "ci95": [
+    0.3908,
+    0.7545
+   ],
+   "acc_lb95_1sided": 0.418
+  },
+  {
+   "k": 4,
+   "confidence": 0.8,
+   "n": 47,
+   "correct": 28,
+   "accuracy": 0.5957,
+   "ci95": [
+    0.4427,
+    0.7363
+   ],
+   "acc_lb95_1sided": 0.4654
+  },
+  {
+   "k": 5,
+   "confidence": 1.0,
+   "n": 314,
+   "correct": 288,
+   "accuracy": 0.9172,
+   "ci95": [
+    0.881,
+    0.9452
+   ],
+   "acc_lb95_1sided": 0.887
+  }
+ ],
+ "ltt_full_450_cal_only": {
+  "0.05": {
+   "Word overlap (TF-IDF, 5 calls)": {
+    "certified": false,
+    "threshold": null,
+    "coverage_pct": 0.0,
+    "emp_err_pct": null,
+    "calls_per_q": 5.0
+   },
+   "Agreement k/5 (5 calls)": {
+    "certified": false,
+    "threshold": null,
+    "coverage_pct": 0.0,
+    "emp_err_pct": null,
+    "calls_per_q": 5.0
+   },
+   "Framework A0.30+LN2 + k/5 (1,640 calls)": {
+    "certified": false,
+    "threshold": null,
+    "coverage_pct": 0.0,
+    "emp_err_pct": null,
+    "calls_per_q": 3.64
+   },
+   "Framework A0.30+LN2 + TF-IDF (1,640 calls)": {
+    "certified": false,
+    "threshold": null,
+    "coverage_pct": 0.0,
+    "emp_err_pct": null,
+    "calls_per_q": 3.64
+   }
+  },
+  "0.1": {
+   "Word overlap (TF-IDF, 5 calls)": {
+    "certified": true,
+    "threshold": "tf<=0.35",
+    "p_value": 0.02584,
+    "accepted": 254,
+    "coverage_pct": 56.4,
+    "errors": 16,
+    "emp_err_pct": 6.3,
+    "err_ub95_pct": 9.4,
+    "calls_per_q": 5.0
+   },
+   "Agreement k/5 (5 calls)": {
+    "certified": false,
+    "threshold": null,
+    "coverage_pct": 0.0,
+    "emp_err_pct": null,
+    "calls_per_q": 5.0
+   },
+   "Framework A0.30+LN2 + k/5 (1,640 calls)": {
+    "certified": true,
+    "threshold": "easy_only",
+    "p_value": 0.01092,
+    "accepted": 140,
+    "coverage_pct": 31.1,
+    "errors": 6,
+    "emp_err_pct": 4.3,
+    "err_ub95_pct": 8.3,
+    "calls_per_q": 3.64
+   },
+   "Framework A0.30+LN2 + TF-IDF (1,640 calls)": {
+    "certified": true,
+    "threshold": "easy_or_hard_tf<=0.35",
+    "p_value": 0.02954,
+    "accepted": 251,
+    "coverage_pct": 55.8,
+    "errors": 16,
+    "emp_err_pct": 6.4,
+    "err_ub95_pct": 9.5,
+    "calls_per_q": 3.64
+   }
+  },
+  "0.15": {
+   "Word overlap (TF-IDF, 5 calls)": {
+    "certified": true,
+    "threshold": "tf<=0.45",
+    "p_value": 0.00326,
+    "accepted": 296,
+    "coverage_pct": 65.8,
+    "errors": 28,
+    "emp_err_pct": 9.5,
+    "err_ub95_pct": 12.7,
+    "calls_per_q": 5.0
+   },
+   "Agreement k/5 (5 calls)": {
+    "certified": true,
+    "threshold": "k>=5",
+    "p_value": 0.00025,
+    "accepted": 314,
+    "coverage_pct": 69.8,
+    "errors": 26,
+    "emp_err_pct": 8.3,
+    "err_ub95_pct": 11.3,
+    "calls_per_q": 5.0
+   },
+   "Framework A0.30+LN2 + k/5 (1,640 calls)": {
+    "certified": true,
+    "threshold": "easy_or_hard_k5",
+    "p_value": 0.00156,
+    "accepted": 315,
+    "coverage_pct": 70.0,
+    "errors": 29,
+    "emp_err_pct": 9.2,
+    "err_ub95_pct": 12.3,
+    "calls_per_q": 3.64
+   },
+   "Framework A0.30+LN2 + TF-IDF (1,640 calls)": {
+    "certified": true,
+    "threshold": "easy_or_hard_tf<=0.45",
+    "p_value": 0.00456,
+    "accepted": 291,
+    "coverage_pct": 64.7,
+    "errors": 28,
+    "emp_err_pct": 9.6,
+    "err_ub95_pct": 13.0,
+    "calls_per_q": 3.64
+   }
+  },
+  "0.2": {
+   "Word overlap (TF-IDF, 5 calls)": {
+    "certified": true,
+    "threshold": "tf<=0.60",
+    "p_value": 0.04589,
+    "accepted": 377,
+    "coverage_pct": 83.8,
+    "errors": 62,
+    "emp_err_pct": 16.4,
+    "err_ub95_pct": 19.9,
+    "calls_per_q": 5.0
+   },
+   "Agreement k/5 (5 calls)": {
+    "certified": true,
+    "threshold": "k>=2",
+    "p_value": 0.02098,
+    "accepted": 408,
+    "coverage_pct": 90.7,
+    "errors": 65,
+    "emp_err_pct": 15.9,
+    "err_ub95_pct": 19.2,
+    "calls_per_q": 5.0
+   },
+   "Framework A0.30+LN2 + k/5 (1,640 calls)": {
+    "certified": true,
+    "threshold": "easy_or_hard_k>=2",
+    "p_value": 0.03257,
+    "accepted": 400,
+    "coverage_pct": 88.9,
+    "errors": 65,
+    "emp_err_pct": 16.2,
+    "err_ub95_pct": 19.6,
+    "calls_per_q": 3.64
+   },
+   "Framework A0.30+LN2 + TF-IDF (1,640 calls)": {
+    "certified": true,
+    "threshold": "easy_or_hard_tf<=0.55",
+    "p_value": 0.00638,
+    "accepted": 336,
+    "coverage_pct": 74.7,
+    "errors": 49,
+    "emp_err_pct": 14.6,
+    "err_ub95_pct": 18.1,
+    "calls_per_q": 3.64
+   }
+  }
+ },
+ "ltt_500_splits_50_50": {
+  "0.05": {
+   "Word overlap (TF-IDF, 5 calls)": {
+    "certified_pct": 0.0
+   },
+   "Agreement k/5 (5 calls)": {
+    "certified_pct": 0.0
+   },
+   "Framework A0.30+LN2 + k/5 (1,640 calls)": {
+    "certified_pct": 0.0
+   },
+   "Framework A0.30+LN2 + TF-IDF (1,640 calls)": {
+    "certified_pct": 0.0
+   }
+  },
+  "0.1": {
+   "Word overlap (TF-IDF, 5 calls)": {
+    "certified_pct": 53.2,
+    "mean_test_cov_pct": 42.2,
+    "mean_test_err_pct": 5.0,
+    "p95_test_err_pct": 7.9,
+    "emp_test_viol_pct": 0.0,
+    "mean_calls_per_q": 5.0
+   },
+   "Agreement k/5 (5 calls)": {
+    "certified_pct": 1.0,
+    "mean_test_cov_pct": 70.4,
+    "mean_test_err_pct": 11.2,
+    "p95_test_err_pct": 12.4,
+    "emp_test_viol_pct": 100.0,
+    "mean_calls_per_q": 5.0
+   },
+   "Framework A0.30+LN2 + k/5 (1,640 calls)": {
+    "certified_pct": 21.6,
+    "mean_test_cov_pct": 31.4,
+    "mean_test_err_pct": 5.6,
+    "p95_test_err_pct": 5.8,
+    "emp_test_viol_pct": 0.0,
+    "mean_calls_per_q": 3.63
+   },
+   "Framework A0.30+LN2 + TF-IDF (1,640 calls)": {
+    "certified_pct": 21.6,
+    "mean_test_cov_pct": 47.3,
+    "mean_test_err_pct": 5.8,
+    "p95_test_err_pct": 7.9,
+    "emp_test_viol_pct": 0.0,
+    "mean_calls_per_q": 3.63
+   }
+  },
+  "0.15": {
+   "Word overlap (TF-IDF, 5 calls)": {
+    "certified_pct": 99.8,
+    "mean_test_cov_pct": 63.4,
+    "mean_test_err_pct": 9.0,
+    "p95_test_err_pct": 11.4,
+    "emp_test_viol_pct": 1.8,
+    "mean_calls_per_q": 5.0
+   },
+   "Agreement k/5 (5 calls)": {
+    "certified_pct": 94.8,
+    "mean_test_cov_pct": 69.9,
+    "mean_test_err_pct": 8.4,
+    "p95_test_err_pct": 10.3,
+    "emp_test_viol_pct": 0.2,
+    "mean_calls_per_q": 5.0
+   },
+   "Framework A0.30+LN2 + k/5 (1,640 calls)": {
+    "certified_pct": 100.0,
+    "mean_test_cov_pct": 62.3,
+    "mean_test_err_pct": 8.4,
+    "p95_test_err_pct": 10.8,
+    "emp_test_viol_pct": 0.0,
+    "mean_calls_per_q": 3.65
+   },
+   "Framework A0.30+LN2 + TF-IDF (1,640 calls)": {
+    "certified_pct": 100.0,
+    "mean_test_cov_pct": 62.0,
+    "mean_test_err_pct": 9.0,
+    "p95_test_err_pct": 11.6,
+    "emp_test_viol_pct": 1.6,
+    "mean_calls_per_q": 3.65
+   }
+  },
+  "0.2": {
+   "Word overlap (TF-IDF, 5 calls)": {
+    "certified_pct": 100.0,
+    "mean_test_cov_pct": 74.6,
+    "mean_test_err_pct": 14.0,
+    "p95_test_err_pct": 18.2,
+    "emp_test_viol_pct": 0.0,
+    "mean_calls_per_q": 5.0
+   },
+   "Agreement k/5 (5 calls)": {
+    "certified_pct": 100.0,
+    "mean_test_cov_pct": 85.4,
+    "mean_test_err_pct": 14.3,
+    "p95_test_err_pct": 17.2,
+    "emp_test_viol_pct": 0.0,
+    "mean_calls_per_q": 5.0
+   },
+   "Framework A0.30+LN2 + k/5 (1,640 calls)": {
+    "certified_pct": 100.0,
+    "mean_test_cov_pct": 82.6,
+    "mean_test_err_pct": 14.2,
+    "p95_test_err_pct": 17.6,
+    "emp_test_viol_pct": 0.0,
+    "mean_calls_per_q": 3.65
+   },
+   "Framework A0.30+LN2 + TF-IDF (1,640 calls)": {
+    "certified_pct": 100.0,
+    "mean_test_cov_pct": 72.6,
+    "mean_test_err_pct": 13.9,
+    "p95_test_err_pct": 18.4,
+    "emp_test_viol_pct": 0.0,
+    "mean_calls_per_q": 3.65
+   }
+  }
+ },
+ "note": "LTT Fixed Sequence Testing controls true population risk P(R(lambda_hat) <= alpha) >= 1 - delta per alpha without Bonferroni penalty under the conditional binomial model. emp_test_viol_pct measures empirical test-half error > alpha (which also includes finite test-sample noise on n~150-225)."
+}

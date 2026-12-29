@@ -311,8 +311,13 @@ def main() -> int:
         help="skip questions that already have samples from any model; use when a fresh model/quota window should only start untouched questions (keeps one model per question)",
     )
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--log-path", help="write generations to this file instead of logs/generations.jsonl (failures go next to it)")
     parser.add_argument("--list-models", action="store_true")
     args = parser.parse_args()
+    if args.log_path:
+        config.GENERATIONS_PATH = Path(args.log_path)
+        config.FAILURES_PATH = config.GENERATIONS_PATH.with_name(config.GENERATIONS_PATH.stem + "_failures.jsonl")
+        config.GENERATIONS_PATH.parent.mkdir(parents=True, exist_ok=True)
 
     if args.list_models:
         for provider_cls in (GroqProvider, GeminiProvider):
