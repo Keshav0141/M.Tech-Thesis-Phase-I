@@ -1,0 +1,170 @@
+{
+  "oracles": {
+    "anthropic/claude-sonnet-5-5@default": {
+      "n_labeled": 428,
+      "needs_review": 21,
+      "no_extraction": 1,
+      "acc_pct": 92.1,
+      "lcb95_pct": 89.6,
+      "by_cat_pct": {
+        "factual": 90.7,
+        "math": 97.3,
+        "reasoning": 87.9
+      }
+    },
+    "google/gemini-3.8-flash": {
+      "n_labeled": 429,
+      "needs_review": 18,
+      "no_extraction": 3,
+      "acc_pct": 93.0,
+      "lcb95_pct": 90.6,
+      "by_cat_pct": {
+        "factual": 92.4,
+        "math": 96.7,
+        "reasoning": 89.8
+      }
+    },
+    "openai/gpt-oss-120b": {
+      "n_labeled": 426,
+      "needs_review": 23,
+      "no_extraction": 1,
+      "acc_pct": 82.6,
+      "lcb95_pct": 79.3,
+      "by_cat_pct": {
+        "factual": 73.8,
+        "math": 96.0,
+        "reasoning": 76.7
+      }
+    }
+  },
+  "small_models": [
+    {
+      "model": "Qwen3.8-27B (27B)",
+      "n_total": 450,
+      "n_labeled": 450,
+      "needs_review": 0,
+      "no_extraction": 0,
+      "solo_acc_pct": 77.1,
+      "solo_lcb95_pct": 73.6,
+      "by_cat_pct": {
+        "factual": 64.7,
+        "math": 94.7,
+        "reasoning": 72.0
+      },
+      "fw_accepted": 315,
+      "fw_coverage_pct": 70.0,
+      "fw_acc_pct": 90.8,
+      "fw_lcb95_pct": 87.7,
+      "fw_wrong_caught": "74/103",
+      "fw_recall_pct": 71.8,
+      "fw_escalated_total": 135,
+      "fw_small_calls": 1640,
+      "all5_agree_cov_pct": 69.8,
+      "all5_agree_acc_pct": 91.7,
+      "auroc_distinct": 0.811,
+      "auroc_k_agree": 0.817,
+      "hybrids": {
+        "openai/gpt-oss-120b": {
+          "hybrid_acc_pct": 83.6,
+          "hybrid_lcb95_pct": 80.3,
+          "big_solo_acc_pct": 82.6,
+          "big_calls_used": 135,
+          "big_calls_pct": 30.0,
+          "big_calls_saved_pct": 70.0,
+          "recoveries": 31,
+          "regressions": 6,
+          "net_gain_q": 25,
+          "n_compared": 426
+        },
+        "google/gemini-3.8-flash": {
+          "hybrid_acc_pct": 89.5,
+          "hybrid_lcb95_pct": 86.8,
+          "big_solo_acc_pct": 93.0,
+          "big_calls_used": 135,
+          "big_calls_pct": 30.0,
+          "big_calls_saved_pct": 70.0,
+          "recoveries": 56,
+          "regressions": 6,
+          "net_gain_q": 50,
+          "n_compared": 429
+        },
+        "anthropic/claude-sonnet-5-5@default": {
+          "hybrid_acc_pct": 90.2,
+          "hybrid_lcb95_pct": 87.5,
+          "big_solo_acc_pct": 92.1,
+          "big_calls_used": 135,
+          "big_calls_pct": 30.0,
+          "big_calls_saved_pct": 70.0,
+          "recoveries": 55,
+          "regressions": 5,
+          "net_gain_q": 50,
+          "n_compared": 428
+        }
+      }
+    },
+    {
+      "model": "Llama-3.1-8B (8B)",
+      "n_total": 450,
+      "n_labeled": 438,
+      "needs_review": 12,
+      "no_extraction": 0,
+      "solo_acc_pct": 69.9,
+      "solo_lcb95_pct": 66.0,
+      "by_cat_pct": {
+        "factual": 58.7,
+        "math": 88.7,
+        "reasoning": 61.3
+      },
+      "fw_accepted": 284,
+      "fw_coverage_pct": 64.8,
+      "fw_acc_pct": 84.5,
+      "fw_lcb95_pct": 80.5,
+      "fw_wrong_caught": "88/132",
+      "fw_recall_pct": 66.7,
+      "fw_escalated_total": 159,
+      "fw_small_calls": 1640,
+      "all5_agree_cov_pct": 55.9,
+      "all5_agree_acc_pct": 86.1,
+      "auroc_distinct": 0.741,
+      "auroc_k_agree": 0.768,
+      "hybrids": {
+        "openai/gpt-oss-120b": {
+          "hybrid_acc_pct": 79.6,
+          "hybrid_lcb95_pct": 76.1,
+          "big_solo_acc_pct": 82.9,
+          "big_calls_used": 159,
+          "big_calls_pct": 35.3,
+          "big_calls_saved_pct": 64.7,
+          "recoveries": 56,
+          "regressions": 14,
+          "net_gain_q": 42,
+          "n_compared": 422
+        },
+        "google/gemini-3.8-flash": {
+          "hybrid_acc_pct": 86.9,
+          "hybrid_lcb95_pct": 83.9,
+          "big_solo_acc_pct": 93.0,
+          "big_calls_used": 159,
+          "big_calls_pct": 35.3,
+          "big_calls_saved_pct": 64.7,
+          "recoveries": 70,
+          "regressions": 2,
+          "net_gain_q": 68,
+          "n_compared": 426
+        },
+        "anthropic/claude-sonnet-5-5@default": {
+          "hybrid_acc_pct": 85.6,
+          "hybrid_lcb95_pct": 82.5,
+          "big_solo_acc_pct": 92.2,
+          "big_calls_used": 159,
+          "big_calls_pct": 35.3,
+          "big_calls_saved_pct": 64.7,
+          "recoveries": 71,
+          "regressions": 6,
+          "net_gain_q": 65,
+          "n_compared": 425
+        }
+      }
+    }
+  ]
+}
