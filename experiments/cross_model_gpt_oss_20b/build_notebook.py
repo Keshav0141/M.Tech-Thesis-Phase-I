@@ -102,20 +102,26 @@ if tokenizer.pad_token_id is None:
 tokenizer.padding_side = "left"
 
 n_gpu = torch.cuda.device_count()
+if n_gpu >= 2:
+    # Deterministic pure-GPU split across 2x T4 (~6 GiB each, zero CPU/disk offload!)
+    device_map = {"model.embed_tokens": 0, "model.norm": 1, "model.rotary_emb": 0, "lm_head": 1}
+    for i in range(24):
+        device_map[f"model.layers.{i}"] = 0 if i < 12 else 1
+else:
+    device_map = {"": 0}
+
 load_kwargs = dict(
-    device_map="auto",
+    device_map=device_map,
     dtype=torch.float16,
     low_cpu_mem_usage=True,
 )
-if n_gpu >= 2:
-    load_kwargs["max_memory"] = {i: "13GiB" for i in range(n_gpu)}
 
 try:
     model = AutoModelForCausalLM.from_pretrained(MODEL_ID, **load_kwargs)
-except TypeError:
-    load_kwargs.pop("dtype", None)
-    load_kwargs["torch_dtype"] = torch.float16
-    model = AutoModelForCausalLM.from_pretrained(MODEL_ID, **load_kwargs)
+except Exception as e1:
+    print(f"Explicit split failed ({type(e1).__name__}: {e1}); trying balanced_low_0 / torch_dtype")
+    lk = dict(device_map="balanced" if n_gpu >= 2 else "auto", torch_dtype=torch.float16, low_cpu_mem_usage=True)
+    model = AutoModelForCausalLM.from_pretrained(MODEL_ID, **lk)
 
 model.eval()
 print(f"Loaded {MODEL_ID} in {time.time() - t0:.1f}s")
