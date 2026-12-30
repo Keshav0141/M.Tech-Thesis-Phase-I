@@ -283,6 +283,12 @@ def main():
         if len(gemma_graded) == 450:
             small_results.append(eval_small_model("Gemma-3-27B (27B)", gemma_graded, in_dom, easy, oracles))
 
+    g4_p = ROOT / "logs/post_review/gen_gemma4_26b_a4b_t0.7.jsonl"
+    if g4_p.exists():
+        g4_graded = grade_jsonl_5(g4_p, ds_by_id)
+        if len(g4_graded) == 450:
+            small_results.append(eval_small_model("Gemma-4-26B-A4B\n(26B/4B MoE)", g4_graded, in_dom, easy, oracles))
+
     print("\n=== Under-30B Small Models (T=0.7, n=5) + Fixed A0.30+LN2 Framework ===")
     for r in small_results:
         print(f"\n[{r['model']}]  labeled={r['n_labeled']}/450 (rev={r['needs_review']}, noext={r['no_extraction']})")
@@ -297,10 +303,10 @@ def main():
 
     # Thesis-ready plot: Solo vs Framework (abstain) vs Hybrid -> gpt-oss-120b vs Big Solo
     plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10})
-    fig, ax = plt.subplots(figsize=(9.2, 4.8))
+    fig, ax = plt.subplots(figsize=(11.2, 5.4))
     labels = [r["model"] for r in small_results]
     x = np.arange(len(labels))
-    w = 0.20
+    w = 0.24
     solo = [r["solo_acc_pct"] for r in small_results]
     fw_abs = [r["fw_acc_pct"] for r in small_results]
     hyb_120 = [r["hybrids"]["openai/gpt-oss-120b"]["hybrid_acc_pct"] for r in small_results]
@@ -318,18 +324,19 @@ def main():
                         xytext=(0, 3), textcoords="offset points", ha="center", fontsize=8.5, fontweight="bold")
     ax.axhline(big_120, color="#c8553d", ls="--", lw=1.6, label=f"gpt-oss-120b alone ({big_120:.1f}%, 450 calls)")
     if big_gem is not None:
-        ax.axhline(big_gem, color="#7b61a8", ls=":", lw=1.4, label=f"Gemini 3.8 Flash alone ({big_gem:.1f}%)")
+        ax.axhline(big_gem, color="#7b61a8", ls=":", lw=1.5, label=f"Gemini 3.8 Flash alone ({big_gem:.1f}%)")
     if big_cla is not None:
-        ax.axhline(big_cla, color="#d48806", ls="-.", lw=1.4, label=f"Claude Sonnet 5.5 alone ({big_cla:.1f}%)")
+        ax.axhline(big_cla, color="#d48806", ls="-.", lw=1.5, label=f"Claude Sonnet 5.5 alone ({big_cla:.1f}%)")
 
     ax.set_xticks(x)
-    ax.set_xticklabels(labels, fontsize=10.5)
+    ax.set_xticklabels(labels, fontsize=10)
     ax.set_ylabel("Accuracy (%)")
-    ax.set_ylim(50, 102)
+    ax.set_ylim(55, 102)
     ax.grid(axis="y", alpha=0.25)
-    ax.legend(frameon=True, facecolor="white", edgecolor="#ddd", fontsize=8.2, loc="lower right")
+    ax.legend(frameon=False, fontsize=8.8, loc="upper center", bbox_to_anchor=(0.5, -0.14), ncol=3)
     ax.set_title("Making Under-30B Models Behave Like Big LLMs (A0.30+LN2, T = 0.7)")
     fig.tight_layout()
+    fig.subplots_adjust(bottom=0.24)
     fig.savefig(HERE / "small_to_big_results.png", dpi=160)
     plt.close(fig)
     print(f"\nSaved {HERE / 'results.json'} and {HERE / 'small_to_big_results.png'}")
