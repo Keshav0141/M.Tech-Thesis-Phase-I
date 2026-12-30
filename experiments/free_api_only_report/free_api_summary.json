@@ -1,0 +1,217 @@
+{
+  "policy": "Strictly free hosted APIs only (zero paid APIs, zero laptop GPU required for inference).",
+  "primary_under_30b": [
+    {
+      "model": "Qwen3.8-27B",
+      "free_api": "Groq free tier",
+      "n_labeled": 450,
+      "solo_acc_pct": 77.1,
+      "solo_lcb95_pct": 73.6,
+      "fw_a030_ln2": {
+        "calls_per_q": 3.64,
+        "coverage_pct": 70.0,
+        "acc_pct": 90.8,
+        "lcb95_pct": 87.7,
+        "wrong_caught": "74/103",
+        "recall_pct": 71.8,
+        "needs_local_models": true
+      },
+      "zero_local_early_exit": [
+        {
+          "rule": "Ask 2 (2/2 agree)",
+          "calls": 900,
+          "calls_per_q": 2.0,
+          "saved_vs_5_pct": 60.0,
+          "accepted": 368,
+          "coverage_pct": 81.8,
+          "accuracy_pct": 87.5,
+          "lcb95_pct": 84.3,
+          "caught": 57,
+          "wrong_all": 103,
+          "recall_pct": 55.3,
+          "needs_local_models": false
+        },
+        {
+          "rule": "Early-stop 2->3 (3/3)",
+          "calls": 1268,
+          "calls_per_q": 2.82,
+          "saved_vs_5_pct": 43.6,
+          "accepted": 349,
+          "coverage_pct": 77.6,
+          "accuracy_pct": 88.5,
+          "lcb95_pct": 85.3,
+          "caught": 63,
+          "wrong_all": 103,
+          "recall_pct": 61.2,
+          "needs_local_models": false
+        },
+        {
+          "rule": "Early-stop 5/5 seq.",
+          "calls": 1949,
+          "calls_per_q": 4.33,
+          "saved_vs_5_pct": 13.4,
+          "accepted": 314,
+          "coverage_pct": 69.8,
+          "accuracy_pct": 91.7,
+          "lcb95_pct": 88.7,
+          "caught": 77,
+          "wrong_all": 103,
+          "recall_pct": 74.8,
+          "needs_local_models": false
+        }
+      ],
+      "auroc_k_agree": 0.817,
+      "hybrids": {
+        "openai/gpt-oss-120b": {
+          "label": "gpt-oss-120b (117B)",
+          "api": "Groq free tier",
+          "hybrid_acc_pct": 83.6,
+          "hybrid_lcb95_pct": 80.3,
+          "big_solo_acc_pct": 82.6,
+          "big_calls_used": 135,
+          "big_calls_pct": 30.0,
+          "big_calls_saved_pct": 70.0,
+          "recoveries": 31,
+          "regressions": 6,
+          "net_gain_q": 25,
+          "n_compared": 426
+        },
+        "google/gemini-3.8-flash": {
+          "label": "Gemini 3.8 Flash",
+          "api": "Google AI Studio free tier",
+          "hybrid_acc_pct": 89.5,
+          "hybrid_lcb95_pct": 86.8,
+          "big_solo_acc_pct": 93.0,
+          "big_calls_used": 135,
+          "big_calls_pct": 30.0,
+          "big_calls_saved_pct": 70.0,
+          "recoveries": 56,
+          "regressions": 6,
+          "net_gain_q": 50,
+          "n_compared": 429
+        }
+      }
+    },
+    {
+      "model": "Gemma-4-26B-A4B",
+      "free_api": "Google AI Studio / OpenRouter :free",
+      "n_labeled": 433,
+      "solo_acc_pct": 86.4,
+      "solo_lcb95_pct": 83.4,
+      "fw_a030_ln2": {
+        "calls_per_q": 3.64,
+        "coverage_pct": 82.4,
+        "acc_pct": 93.3,
+        "lcb95_pct": 90.7,
+        "wrong_caught": "35/59",
+        "recall_pct": 59.3,
+        "needs_local_models": true
+      },
+      "zero_local_early_exit": [
+        {
+          "rule": "Ask 2 (2/2 agree)",
+          "calls": 866,
+          "calls_per_q": 2.0,
+          "saved_vs_5_pct": 60.0,
+          "accepted": 394,
+          "coverage_pct": 91.0,
+          "accuracy_pct": 90.9,
+          "lcb95_pct": 88.1,
+          "caught": 23,
+          "wrong_all": 59,
+          "recall_pct": 39.0,
+          "needs_local_models": false
+        },
+        {
+          "rule": "Early-stop 2->3 (3/3)",
+          "calls": 1260,
+          "calls_per_q": 2.91,
+          "saved_vs_5_pct": 41.8,
+          "accepted": 382,
+          "coverage_pct": 88.2,
+          "accuracy_pct": 91.9,
+          "lcb95_pct": 89.2,
+          "caught": 28,
+          "wrong_all": 59,
+          "recall_pct": 47.5,
+          "needs_local_models": false
+        },
+        {
+          "rule": "Early-stop 5/5 seq.",
+          "calls": 2013,
+          "calls_per_q": 4.65,
+          "saved_vs_5_pct": 7.0,
+          "accepted": 364,
+          "coverage_pct": 84.1,
+          "accuracy_pct": 93.1,
+          "lcb95_pct": 90.5,
+          "caught": 34,
+          "wrong_all": 59,
+          "recall_pct": 57.6,
+          "needs_local_models": false
+        }
+      ],
+      "auroc_k_agree": 0.747,
+      "hybrids": {
+        "openai/gpt-oss-120b": {
+          "label": "gpt-oss-120b (117B)",
+          "api": "Groq free tier",
+          "hybrid_acc_pct": 86.4,
+          "hybrid_lcb95_pct": 83.4,
+          "big_solo_acc_pct": 83.3,
+          "big_calls_used": 82,
+          "big_calls_pct": 18.2,
+          "big_calls_saved_pct": 81.8,
+          "recoveries": 11,
+          "regressions": 12,
+          "net_gain_q": -1,
+          "n_compared": 420
+        },
+        "google/gemini-3.8-flash": {
+          "label": "Gemini 3.8 Flash",
+          "api": "Google AI Studio free tier",
+          "hybrid_acc_pct": 91.1,
+          "hybrid_lcb95_pct": 88.5,
+          "big_solo_acc_pct": 93.2,
+          "big_calls_used": 82,
+          "big_calls_pct": 18.2,
+          "big_calls_saved_pct": 81.8,
+          "recoveries": 25,
+          "regressions": 6,
+          "net_gain_q": 19,
+          "n_compared": 427
+        }
+      }
+    }
+  ],
+  "tier2_big_models": {
+    "openai/gpt-oss-120b": {
+      "label": "gpt-oss-120b (117B)",
+      "api": "Groq free tier",
+      "n_labeled": 426,
+      "needs_review": 23,
+      "no_extraction": 1,
+      "acc_pct": 82.6,
+      "lcb95_pct": 79.3,
+      "by_cat_pct": {
+        "factual": 73.8,
+        "math": 96.0,
+        "reasoning": 76.7
+      }
+    },
+    "google/gemini-3.8-flash": {
+      "label": "Gemini 3.8 Flash",
+      "api": "Google AI Studio free tier",
+      "n_labeled": 429,
+      "needs_review": 18,
+      "no_extraction": 3,
+      "acc_pct": 93.0,
+      "lcb95_pct": 90.6,
+      "by_cat_pct": {
+        "factual": 92.4,
+        "math": 96.7,
+        "reasoning": 89.8
+      }
+    }
+  }
+}
