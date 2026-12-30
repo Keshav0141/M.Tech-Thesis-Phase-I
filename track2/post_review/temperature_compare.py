@@ -54,7 +54,11 @@ def summarise(rows, temp):
 # answers never seen at mid-review, labelled by hand (same policy: a more specific form of the right name is correct)
 MANUAL = {("factual_0026", "heart"): "incorrect",          # GT Heartbreak Hotel
           ("factual_0076", "dj alan freed"): "correct",    # GT Alan Freed
-          ("factual_0093", "they are all measured in grains"): "correct"}  # GT Grain
+          ("factual_0093", "they are all measured in grains"): "correct",  # GT Grain
+          ("factual_0001", "small water beetle"): "correct",               # GT A WATER BEETLE
+          ("factual_0004", "around world in eighty days"): "correct",      # GT Around the World in 80 days
+          ("factual_0028", "le canard"): "correct",                        # GT Canard ("le" = "the")
+          ("factual_0074", "al"): "incorrect"}                             # GT WALLACE
 MANUAL_PREFIX = {"factual_0035": "incorrect"}  # no final answer; names Edward Heath, GT Anthony Eden
 
 

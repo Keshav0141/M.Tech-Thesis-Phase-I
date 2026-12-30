@@ -84,58 +84,62 @@
    "recall_wrong": 63.8,
    "auroc_distinct_answers": 0.741,
    "mean_distinct_answers": 1.58
+  },
+  "0.9": {
+   "temperature": 0.9,
+   "questions": 300,
+   "by_category": {
+    "factual": 146,
+    "math": 10,
+    "reasoning": 144
+   },
+   "first_answer_labels": {
+    "correct": 202,
+    "incorrect": 97,
+    "no_extraction": 1
+   },
+   "labelled": 299,
+   "first_wrong": 97,
+   "first_accuracy": 67.6,
+   "all_answers_accuracy": 65.7,
+   "cut_off_answers": 25,
+   "agree": 164,
+   "disagree": 135,
+   "TP": 72,
+   "FP": 63,
+   "FN": 25,
+   "TN": 139,
+   "precision_correct_agree": 84.8,
+   "recall_wrong": 74.2,
+   "auroc_distinct_answers": 0.757,
+   "mean_distinct_answers": 1.8
   }
  },
  "needs_review_left": [
   [
-   "factual_0016",
-   "Wells",
-   "The smallest city in England by population, excluding the City of London, is St Davids. However, St Davids is in Wales. In England, the smallest city by population is often cited as Wokingham or simil"
+   "factual_0023",
+   "CALDEY",
+   "Ynys Eiri (Lundy)\n\nWait, Lundy is off the coast of North Devon (England). Let me re-evaluate.\n\nThe question asks for an island off the coast of South Wales, just south of Tenby.\nSt Davids is near Tenb"
   ],
   [
-   "factual_0029",
-   "Richard Simmons",
-   "To answer this factual question, I need to identify the person associated with the weight-loss tape series \"Sweatin' to the Oldies.\"\n\n1.  **Search/Recall:** I recall that \"Sweatin' to the Oldies\" is a"
+   "factual_0061",
+   "Fotheringhay Castle",
+   "Farnworth Castle is incorrect; the correct castle is Farnham? No, let's verify. Richard III was born at Farnworth? No.\n\nRichard III (1452\u20131485) was born at Farnham? No.\nHe was born at Farnworth? No.\n\n"
   ],
   [
-   "factual_0031",
-   "Gratin",
-   "The cooking technique you are referring to is called **baking**. However, the specific term for the dish itself, especially when it involves a top crust or topping, is often called a **casserole** or "
+   "factual_0065",
+   "Richard O'Brien",
+   "Richard Obert and Richard O'Brien (with Richard O'Brien as the primary writer, often cited alone; the show was co-written by Richard O'Brien and Richard Obert, but O'Brien is universally credited as t"
   ],
   [
-   "factual_0034",
-   "RUPERT BROOKE",
-   "The poet is Wilfred Owen. However, the poem \"Tiare Tahiti\" is not by Wilfred Owen; it is by D.H. Lawrence. Let me re-evaluate.\n\nActually, \"Tiare Tahiti\" is a poem by D.H. Lawrence, who died in 1930, n"
-  ],
-  [
-   "factual_0047",
-   "Boat",
-   "A type of boat"
+   "factual_0066",
+   "Molokai",
+   "The 1999 film starring Peter O'Toole as Father Damien is titled \"Kamehameha's Hula Girls.\" However, the question asks for an island name. Let me re-evaluate.\n\nThere is a 1999 movie called *Kamehameha'"
   ],
   [
    "factual_0071",
    "Coxed fours",
-   "The question contains a false premise. All standard boat classes (lightweight and weight) that were part of the World Rowing Championships before 2007 continued to be included in the World Rowing Cham"
-  ],
-  [
-   "factual_0086",
-   "Ron Ely",
-   "The actor who played Tarzan in the 1966-1969 TV series was Mike Henry. However, the most famous star of the live-action TV series \"Tarzan\" that aired from 1966 to 1969 was actually **Mike Henry** (who"
-  ],
-  [
-   "factual_0093",
-   "Grain",
-   "They are all associated with the unit or concept of a grain"
-  ],
-  [
-   "factual_0093",
-   "Grain",
-   "grains"
-  ],
-  [
-   "factual_0121",
-   "Bernard",
-   "George Bernard Shaw"
+   "To determine which boat class was not run as a World Rowing Championship event after 2007, it is helpful to look at the history of rowing classes.\n\nThe **Coxless Quadruple Sculls (M4x/W4x)** for light"
   ]
  ]
 }
