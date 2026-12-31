@@ -66,53 +66,53 @@
         "openai/gpt-oss-120b": {
           "label": "gpt-oss-120b (117B)",
           "api": "Groq free tier",
-          "hybrid_acc_pct": 83.6,
-          "hybrid_lcb95_pct": 80.3,
-          "big_solo_acc_pct": 82.6,
+          "hybrid_acc_pct": 83.8,
+          "hybrid_lcb95_pct": 80.6,
+          "big_solo_acc_pct": 82.7,
           "big_calls_used": 135,
           "big_calls_pct": 30.0,
           "big_calls_saved_pct": 70.0,
-          "recoveries": 31,
-          "regressions": 6,
-          "net_gain_q": 25,
-          "n_compared": 426
+          "recoveries": 37,
+          "regressions": 7,
+          "net_gain_q": 30,
+          "n_compared": 450
         },
         "google/gemini-3.8-flash": {
           "label": "Gemini 3.8 Flash",
           "api": "Google AI Studio free tier",
-          "hybrid_acc_pct": 89.5,
-          "hybrid_lcb95_pct": 86.8,
-          "big_solo_acc_pct": 93.0,
+          "hybrid_acc_pct": 90.0,
+          "hybrid_lcb95_pct": 87.4,
+          "big_solo_acc_pct": 93.3,
           "big_calls_used": 135,
           "big_calls_pct": 30.0,
           "big_calls_saved_pct": 70.0,
-          "recoveries": 56,
+          "recoveries": 64,
           "regressions": 6,
-          "net_gain_q": 50,
-          "n_compared": 429
+          "net_gain_q": 58,
+          "n_compared": 450
         }
       }
     },
     {
       "model": "Gemma-4-26B-A4B",
       "free_api": "Google AI Studio + OpenRouter :free",
-      "n_labeled": 433,
-      "needs_review": 15,
-      "no_extraction": 2,
+      "n_labeled": 450,
+      "needs_review": 0,
+      "no_extraction": 0,
       "solo_acc_pct": 86.4,
-      "solo_lcb95_pct": 83.4,
+      "solo_lcb95_pct": 83.5,
       "by_cat_pct": {
-        "factual": 74.1,
+        "factual": 76.7,
         "math": 96.7,
-        "reasoning": 87.2
+        "reasoning": 86.0
       },
       "fw_a030_ln2": {
         "calls_per_q": 3.64,
-        "coverage_pct": 82.4,
-        "acc_pct": 93.3,
-        "lcb95_pct": 90.7,
-        "wrong_caught": "35/59",
-        "recall_pct": 59.3,
+        "coverage_pct": 81.8,
+        "acc_pct": 93.5,
+        "lcb95_pct": 91.0,
+        "wrong_caught": "37/61",
+        "recall_pct": 60.7,
         "needs_local_models": true
       },
       "zero_local_early_exit": [
@@ -120,89 +120,89 @@
           "rule": "Ask 2 (2/2 agree)",
           "calls": 900,
           "calls_per_q": 2.0,
-          "coverage_pct": 91.0,
-          "accuracy_pct": 90.9,
-          "lcb95_pct": 88.1,
-          "caught": 23,
-          "wrong_all": 59,
-          "recall_pct": 39.0,
+          "coverage_pct": 90.2,
+          "accuracy_pct": 91.1,
+          "lcb95_pct": 88.5,
+          "caught": 25,
+          "wrong_all": 61,
+          "recall_pct": 41.0,
           "needs_local_models": false
         },
         {
           "rule": "Early-stop 2->3 (3/3)",
           "calls": 1306,
           "calls_per_q": 2.9,
-          "coverage_pct": 88.2,
-          "accuracy_pct": 91.9,
-          "lcb95_pct": 89.2,
-          "caught": 28,
-          "wrong_all": 59,
-          "recall_pct": 47.5,
+          "coverage_pct": 87.6,
+          "accuracy_pct": 92.1,
+          "lcb95_pct": 89.5,
+          "caught": 30,
+          "wrong_all": 61,
+          "recall_pct": 49.2,
           "needs_local_models": false
         },
         {
           "rule": "Early-stop 5/5 seq.",
           "calls": 2083,
           "calls_per_q": 4.63,
-          "coverage_pct": 84.1,
-          "accuracy_pct": 93.1,
-          "lcb95_pct": 90.5,
-          "caught": 34,
-          "wrong_all": 59,
-          "recall_pct": 57.6,
+          "coverage_pct": 83.6,
+          "accuracy_pct": 93.4,
+          "lcb95_pct": 90.8,
+          "caught": 36,
+          "wrong_all": 61,
+          "recall_pct": 59.0,
           "needs_local_models": false
         }
       ],
-      "auroc_k_agree": 0.747,
+      "auroc_k_agree": 0.752,
       "hybrids": {
         "openai/gpt-oss-120b": {
           "label": "gpt-oss-120b (117B)",
           "api": "Groq free tier",
-          "hybrid_acc_pct": 86.4,
-          "hybrid_lcb95_pct": 83.4,
-          "big_solo_acc_pct": 83.3,
+          "hybrid_acc_pct": 86.2,
+          "hybrid_lcb95_pct": 83.3,
+          "big_solo_acc_pct": 82.7,
           "big_calls_used": 82,
           "big_calls_pct": 18.2,
           "big_calls_saved_pct": 81.8,
-          "recoveries": 11,
-          "regressions": 12,
+          "recoveries": 14,
+          "regressions": 15,
           "net_gain_q": -1,
-          "n_compared": 420
+          "n_compared": 450
         },
         "google/gemini-3.8-flash": {
           "label": "Gemini 3.8 Flash",
           "api": "Google AI Studio free tier",
-          "hybrid_acc_pct": 91.1,
-          "hybrid_lcb95_pct": 88.5,
-          "big_solo_acc_pct": 93.2,
+          "hybrid_acc_pct": 91.3,
+          "hybrid_lcb95_pct": 88.8,
+          "big_solo_acc_pct": 93.3,
           "big_calls_used": 82,
           "big_calls_pct": 18.2,
           "big_calls_saved_pct": 81.8,
-          "recoveries": 25,
+          "recoveries": 28,
           "regressions": 6,
-          "net_gain_q": 19,
-          "n_compared": 427
+          "net_gain_q": 22,
+          "n_compared": 450
         }
       }
     },
     {
       "model": "Gemma-4-31B",
       "free_api": "Google AI Studio + OpenRouter :free",
-      "n_labeled": 429,
-      "needs_review": 21,
+      "n_labeled": 450,
+      "needs_review": 0,
       "no_extraction": 0,
-      "solo_acc_pct": 84.8,
-      "solo_lcb95_pct": 81.7,
+      "solo_acc_pct": 85.6,
+      "solo_lcb95_pct": 82.5,
       "by_cat_pct": {
-        "factual": 79.1,
+        "factual": 82.0,
         "math": 96.0,
         "reasoning": 78.7
       },
       "fw_a030_ln2": {
         "calls_per_q": 3.64,
-        "coverage_pct": 89.5,
-        "acc_pct": 88.8,
-        "lcb95_pct": 85.8,
+        "coverage_pct": 88.9,
+        "acc_pct": 89.2,
+        "lcb95_pct": 86.4,
         "wrong_caught": "22/65",
         "recall_pct": 33.8,
         "needs_local_models": true
@@ -213,8 +213,8 @@
           "calls": 900,
           "calls_per_q": 2.0,
           "coverage_pct": 95.1,
-          "accuracy_pct": 86.8,
-          "lcb95_pct": 83.7,
+          "accuracy_pct": 87.4,
+          "lcb95_pct": 84.4,
           "caught": 11,
           "wrong_all": 65,
           "recall_pct": 16.9,
@@ -224,9 +224,9 @@
           "rule": "Early-stop 2->3 (3/3)",
           "calls": 1328,
           "calls_per_q": 2.95,
-          "coverage_pct": 93.7,
-          "accuracy_pct": 87.6,
-          "lcb95_pct": 84.5,
+          "coverage_pct": 93.3,
+          "accuracy_pct": 88.1,
+          "lcb95_pct": 85.2,
           "caught": 15,
           "wrong_all": 65,
           "recall_pct": 23.1,
@@ -236,44 +236,44 @@
           "rule": "Early-stop 5/5 seq.",
           "calls": 2159,
           "calls_per_q": 4.8,
-          "coverage_pct": 91.6,
-          "accuracy_pct": 88.5,
-          "lcb95_pct": 85.6,
+          "coverage_pct": 91.1,
+          "accuracy_pct": 89.0,
+          "lcb95_pct": 86.1,
           "caught": 20,
           "wrong_all": 65,
           "recall_pct": 30.8,
           "needs_local_models": false
         }
       ],
-      "auroc_k_agree": 0.633,
+      "auroc_k_agree": 0.629,
       "hybrids": {
         "openai/gpt-oss-120b": {
           "label": "gpt-oss-120b (117B)",
           "api": "Groq free tier",
-          "hybrid_acc_pct": 85.4,
-          "hybrid_lcb95_pct": 82.2,
-          "big_solo_acc_pct": 83.2,
+          "hybrid_acc_pct": 85.8,
+          "hybrid_lcb95_pct": 82.8,
+          "big_solo_acc_pct": 82.7,
           "big_calls_used": 50,
           "big_calls_pct": 11.1,
           "big_calls_saved_pct": 88.9,
           "recoveries": 10,
-          "regressions": 8,
-          "net_gain_q": 2,
-          "n_compared": 417
+          "regressions": 9,
+          "net_gain_q": 1,
+          "n_compared": 450
         },
         "google/gemini-3.8-flash": {
           "label": "Gemini 3.8 Flash",
           "api": "Google AI Studio free tier",
-          "hybrid_acc_pct": 88.2,
-          "hybrid_lcb95_pct": 85.3,
-          "big_solo_acc_pct": 93.2,
+          "hybrid_acc_pct": 88.7,
+          "hybrid_lcb95_pct": 85.9,
+          "big_solo_acc_pct": 93.3,
           "big_calls_used": 50,
           "big_calls_pct": 11.1,
           "big_calls_saved_pct": 88.9,
-          "recoveries": 15,
-          "regressions": 2,
-          "net_gain_q": 13,
-          "n_compared": 424
+          "recoveries": 17,
+          "regressions": 3,
+          "net_gain_q": 14,
+          "n_compared": 450
         }
       }
     }
@@ -282,11 +282,11 @@
     "openai/gpt-oss-120b": {
       "label": "gpt-oss-120b (117B)",
       "api": "Groq free tier",
-      "n_labeled": 426,
-      "acc_pct": 82.6,
-      "lcb95_pct": 79.3,
+      "n_labeled": 450,
+      "acc_pct": 82.7,
+      "lcb95_pct": 79.5,
       "by_cat_pct": {
-        "factual": 73.8,
+        "factual": 75.3,
         "math": 96.0,
         "reasoning": 76.7
       }
@@ -294,13 +294,13 @@
     "google/gemini-3.8-flash": {
       "label": "Gemini 3.8 Flash",
       "api": "Google AI Studio free tier",
-      "n_labeled": 429,
-      "acc_pct": 93.0,
-      "lcb95_pct": 90.6,
+      "n_labeled": 450,
+      "acc_pct": 93.3,
+      "lcb95_pct": 91.1,
       "by_cat_pct": {
-        "factual": 92.4,
+        "factual": 93.3,
         "math": 96.7,
-        "reasoning": 89.8
+        "reasoning": 90.0
       }
     }
   }

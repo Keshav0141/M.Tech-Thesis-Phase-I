@@ -93,12 +93,22 @@ def main():
     ds_by_id = {q["question_id"]: q for q in ds_list if q.get("validation_status") != "rejected"}
     in_dom, easy = ev.load_routing()
     all_oracles = ev.grade_oracle_1(ROOT / "logs/post_review/tier2_oracle_450.jsonl", ds_by_id)
+    overrides = json.loads((HERE / "manual_overrides.json").read_text(encoding="utf-8"))
+
+    def apply_overrides(model_key: str, graded: dict[str, dict]):
+        ov = overrides.get(model_key, {})
+        for qid, lbl in ov.items():
+            if qid in graded:
+                graded[qid]["per_sample"][0]["label"] = lbl
+                graded[qid]["per_sample"][0]["label_source"] = "manual_override"
 
     FREE_BIG = {
         "openai/gpt-oss-120b": ("gpt-oss-120b (117B)", "Groq free tier"),
         "google/gemini-3.8-flash": ("Gemini 3.8 Flash", "Google AI Studio free tier"),
     }
     oracles = {k: all_oracles[k] for k in FREE_BIG}
+    for k in oracles:
+        apply_overrides(k, oracles[k])
 
     big_out = {}
     for m, (lbl, api) in FREE_BIG.items():
@@ -121,6 +131,8 @@ def main():
     qwen_graded = {json.loads(l)["question_id"]: json.loads(l) for l in (ROOT / "results/correctness.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()}
     g4_moe_graded = ev.grade_jsonl_5(ROOT / "logs/post_review/gen_gemma4_26b_a4b_t0.7.jsonl", ds_by_id)
     g4_31b_graded = ev.grade_jsonl_5(ROOT / "logs/post_review/gen_gemma4_31b_t0.7.jsonl", ds_by_id)
+    apply_overrides("Gemma-4-26B-A4B", g4_moe_graded)
+    apply_overrides("Gemma-4-31B", g4_31b_graded)
 
     specs = [
         ("Qwen3.8-27B", "Groq free tier", qwen_graded),
